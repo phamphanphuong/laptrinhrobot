@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-11-29T03:46:27.448965+00:00",
+  "url": "http://127.0.0.1:8767/index.html",
+  "score": 100,
+  "guardrails_passed": true,
+  "violations": [],
+  "screenshots": {
+    "mobile": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/mobile.png",
+    "tablet": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/tablet.png",
+    "desktop": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/desktop.png"
+  },
+  "viewports": {
+    "mobile": {
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": []
+    },
+    "tablet": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": []
+    },
+    "desktop": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": []
+    }
+  }
+}

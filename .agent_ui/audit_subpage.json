@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-11-29T03:51:07.490418+00:00",
+  "url": "http://127.0.0.1:8767/privacy.html",
+  "score": 95,
+  "guardrails_passed": false,
+  "violations": [
+    "1 mobile interactive element(s) smaller than 44x44px"
+  ],
+  "screenshots": {
+    "mobile": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/subpages/mobile.png",
+    "tablet": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/subpages/tablet.png",
+    "desktop": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/subpages/desktop.png"
+  },
+  "viewports": {
+    "mobile": {
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": [
+        {
+          "tag": "a",
+          "text": "Lập Trình Robot",
+          "width": 198,
+          "height": 40
+        }
+      ]
+    },
+    "tablet": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": []
+    },
+    "desktop": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "horizontalOverflow": false,
+      "overflowDelta": 0,
+      "overflowElements": [],
+      "missingAltImages": [],
+      "smallTouchTargets": []
+    }
+  }
+}
