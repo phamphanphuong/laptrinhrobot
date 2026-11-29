@@ -1,11 +1,9 @@
 {
-  "timestamp": "2026-11-29T03:51:07.490418+00:00",
+  "timestamp": "2026-11-29T03:52:12.013969+00:00",
   "url": "http://127.0.0.1:8767/privacy.html",
-  "score": 95,
-  "guardrails_passed": false,
-  "violations": [
-    "1 mobile interactive element(s) smaller than 44x44px"
-  ],
+  "score": 100,
+  "guardrails_passed": true,
+  "violations": [],
   "screenshots": {
     "mobile": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/subpages/mobile.png",
     "tablet": "G:/LapTrinhRobot.com/.agent_ui/audit_screenshots/subpages/tablet.png",
@@ -19,14 +17,7 @@
       "overflowDelta": 0,
       "overflowElements": [],
       "missingAltImages": [],
-      "smallTouchTargets": [
-        {
-          "tag": "a",
-          "text": "Lập Trình Robot",
-          "width": 198,
-          "height": 40
-        }
-      ]
+      "smallTouchTargets": []
     },
     "tablet": {
       "scrollWidth": 768,
