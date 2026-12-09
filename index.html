@@ -17,9 +17,11 @@
     content="lập trình robot, học robotics trẻ em, học lập trình cho trẻ, luyện thi chuyên tin c++, scratch thiếu nhi, python cho trẻ em tphcm">
 
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-  <meta name="theme-color" content="#059669">
+  <meta name="theme-color" content="#047857">
   <link rel="canonical" href="https://laptrinhrobot.com/">
-  <link rel="preload" as="image" href="images/seo/class.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="images/seo/class-480w.webp"
+    imagesrcset="images/seo/class-480w.webp 480w, images/seo/class-640w.webp 640w, images/seo/class-800w.webp 800w"
+    imagesizes="(max-width: 1023px) 92vw, 550px" fetchpriority="high">
 
   <!-- OpenGraph -->
   <meta property="og:type" content="website">
@@ -146,46 +148,39 @@
   }
   </script>
 
-  <!-- Google Fonts: Inter cho độ rõ nét tối đa tiếng Việt & số -->
+  <!-- Google Fonts: Non-render-blocking + fallback metric overrides to prevent CLS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap">
+  </noscript>
 
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-            heading: ['Montserrat', 'Inter', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              green: '#059669',     /* Xanh lá đậm chuẩn WCAG */
-              greenHover: '#047857',
-              mint: '#F4F8F6',      /* Nền sáng xanh bạc hà nhạt */
-              orange: '#EA580C',    /* Cam đậm ấm áp, kích thích hành động */
-              orangeHover: '#C2410C',
-              dark: '#111827',      /* Chữ chính tương phản cao */
-              sub: '#374151',       /* Chữ phụ rõ nét */
-              border: '#E5E7EB',
-              zalo: '#0068FF'
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,Inter Fallback,system-ui,-apple-system,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.bottom-6{bottom:1.5rem}.right-6{right:1.5rem}.top-0{top:0}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:.25rem}.mr-2{margin-right:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-11{height:2.75rem}.h-4{height:1rem}.h-44{height:11rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-auto{height:auto}.max-h-\[420px\]{max-height:420px}.min-h-\[44px\]{min-height:44px}.min-h-\[48px\]{min-height:48px}.min-h-\[68px\]{min-height:68px}.w-11{width:2.75rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[44px\]{min-width:44px}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes spin{to{transform:rotate(1turn)}}.animate-spin{animation:spin 1s linear infinite}.cursor-not-allowed{cursor:not-allowed}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.break-all{word-break:break-all}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l-8{border-left-width:8px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-blue-300{--tw-border-opacity:1;border-color:rgb(147 197 253/var(--tw-border-opacity,1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235/var(--tw-border-opacity,1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183/var(--tw-border-opacity,1))}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105/var(--tw-border-opacity,1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246/var(--tw-border-opacity,1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235/var(--tw-border-opacity,1))}.border-purple-300{--tw-border-opacity:1;border-color:rgb(216 180 254/var(--tw-border-opacity,1))}.border-purple-700{--tw-border-opacity:1;border-color:rgb(126 34 206/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-teal-300{--tw-border-opacity:1;border-color:rgb(94 234 212/var(--tw-border-opacity,1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110/var(--tw-border-opacity,1))}.border-l-emerald-700{--tw-border-opacity:1;border-left-color:rgb(4 120 87/var(--tw-border-opacity,1))}.bg-\[\#0068FF\]{--tw-bg-opacity:1;background-color:rgb(0 104 255/var(--tw-bg-opacity,1))}.bg-\[\#047857\]{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-\[\#155EC2\]{--tw-bg-opacity:1;background-color:rgb(21 94 194/var(--tw-bg-opacity,1))}.bg-\[\#C2410C\]{--tw-bg-opacity:1;background-color:rgb(194 65 12/var(--tw-bg-opacity,1))}.bg-\[\#F4F8F6\]{--tw-bg-opacity:1;background-color:rgb(244 248 246/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235/var(--tw-bg-opacity,1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251/var(--tw-bg-opacity,1))}.bg-purple-700{--tw-bg-opacity:1;background-color:rgb(126 34 206/var(--tw-bg-opacity,1))}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/95{background-color:hsla(0,0%,100%,.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-\[\#F4F8F6\]{--tw-gradient-from:#f4f8f6 var(--tw-gradient-from-position);--tw-gradient-to:rgba(244,248,246,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-white{--tw-gradient-to:hsla(0,0%,100%,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#fff var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-emerald-50\/40{--tw-gradient-to:rgba(236,253,245,.4) var(--tw-gradient-to-position)}.fill-current{fill:currentColor}.object-cover{-o-object-fit:cover;object-fit:cover}.p-3\.5{padding:.875rem}.p-5{padding:1.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:.5rem}.pb-24{padding-bottom:6rem}.pb-6{padding-bottom:1.5rem}.pl-0{padding-left:0}.pt-10{padding-top:2.5rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[17px\]{font-size:17px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[\#0068FF\]{--tw-text-opacity:1;color:rgb(0 104 255/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81/var(--tw-text-opacity,1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55/var(--tw-text-opacity,1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206/var(--tw-text-opacity,1))}.text-purple-900{--tw-text-opacity:1;color:rgb(88 28 135/var(--tw-text-opacity,1))}.text-purple-950{--tw-text-opacity:1;color:rgb(59 7 100/var(--tw-text-opacity,1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74/var(--tw-text-opacity,1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.opacity-75{opacity:.75}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#104A9B\]:hover{--tw-bg-opacity:1;background-color:rgb(16 74 155/var(--tw-bg-opacity,1))}.hover\:bg-\[\#9A3412\]:hover{--tw-bg-opacity:1;background-color:rgb(154 52 18/var(--tw-bg-opacity,1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.hover\:bg-emerald-900:hover{--tw-bg-opacity:1;background-color:rgb(6 78 59/var(--tw-bg-opacity,1))}.hover\:bg-purple-50:hover{--tw-bg-opacity:1;background-color:rgb(250 245 255/var(--tw-bg-opacity,1))}.hover\:bg-red-800:hover{--tw-bg-opacity:1;background-color:rgb(153 27 27/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-teal-50:hover{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.hover\:text-amber-800:hover{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.hover\:text-amber-900:hover{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.hover\:text-emerald-700:hover{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.hover\:text-emerald-800:hover{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.hover\:text-rose-800:hover{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-emerald-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.active\:bg-blue-700:active{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.active\:bg-emerald-900:active{--tw-bg-opacity:1;background-color:rgb(6 78 59/var(--tw-bg-opacity,1))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:underline{text-decoration-line:underline}@media (min-width:640px){.sm\:mb-10{margin-bottom:2.5rem}.sm\:mb-12{margin-bottom:3rem}.sm\:mb-8{margin-bottom:2rem}.sm\:mt-0{margin-top:0}.sm\:inline-flex{display:inline-flex}.sm\:h-10{height:2.5rem}.sm\:h-48{height:12rem}.sm\:h-6{height:1.5rem}.sm\:h-60{height:15rem}.sm\:w-10{width:2.5rem}.sm\:w-6{width:1.5rem}.sm\:w-auto{width:auto}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-2{gap:.5rem}.sm\:gap-2\.5{gap:.625rem}.sm\:gap-6{gap:1.5rem}.sm\:gap-8{gap:2rem}.sm\:space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.sm\:p-4{padding:1rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-14{padding-top:3.5rem;padding-bottom:3.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:pl-11{padding-left:2.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:pb-8{padding-bottom:2rem}}@media (min-width:1024px){.lg\:col-span-6{grid-column:span 6/span 6}.lg\:w-auto{width:auto}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:gap-10{gap:2.5rem}}</style>
 
   <!-- Hệ Thống Phong Cách Thân Thiện Với Người Lớn Tuổi (Senior-Friendly Accessibility) -->
   <style>
+    @font-face {
+      font-family: 'Inter Fallback';
+      src: local('Arial'), local('Segoe UI'), local('Roboto');
+      size-adjust: 107%;
+      ascent-override: 90%;
+      descent-override: 22%;
+      line-gap-override: 0%;
+    }
+
+    @font-face {
+      font-family: 'Montserrat Fallback';
+      src: local('Arial'), local('Segoe UI'), local('Roboto');
+      size-adjust: 113%;
+      ascent-override: 85%;
+      descent-override: 22%;
+      line-gap-override: 0%;
+    }
+
     /* 1. Thiết lập chữ to rõ ràng chuẩn accessibility */
     html {
       font-size: 16px;
@@ -194,7 +189,7 @@
     }
 
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
       font-size: 18px; /* 1.125rem chuẩn trên Mobile */
       line-height: 1.7;
       color: #111827;
@@ -211,7 +206,7 @@
 
     /* Tiêu đề phân cấp rõ ràng, dễ đọc, không uppercase dài dòng */
     h1, .h1-style {
-      font-family: 'Montserrat', 'Inter', sans-serif;
+      font-family: 'Montserrat', 'Montserrat Fallback', 'Inter', sans-serif;
       font-size: 28px;
       line-height: 1.3;
       font-weight: 800;
@@ -230,7 +225,7 @@
     }
 
     h2, .h2-style {
-      font-family: 'Montserrat', 'Inter', sans-serif;
+      font-family: 'Montserrat', 'Montserrat Fallback', 'Inter', sans-serif;
       font-size: 24px;
       line-height: 1.35;
       font-weight: 800;
@@ -244,7 +239,7 @@
     }
 
     h3, .h3-style {
-      font-family: 'Montserrat', 'Inter', sans-serif;
+      font-family: 'Montserrat', 'Montserrat Fallback', 'Inter', sans-serif;
       font-size: 21px;
       line-height: 1.4;
       font-weight: 700;
@@ -338,13 +333,31 @@
     }
   </style>
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XV0T56M2VW"></script>
+  <!-- Google tag (gtag.js) - Deferred to avoid blocking initial render / LCP -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-XV0T56M2VW');
+    (function(){
+      var loaded = false;
+      function loadGtag() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XV0T56M2VW';
+        document.head.appendChild(s);
+      }
+      if ('requestIdleCallback' in window) {
+        window.addEventListener('load', function() { requestIdleCallback(loadGtag, { timeout: 2000 }); });
+      } else {
+        window.addEventListener('load', function() { setTimeout(loadGtag, 1500); });
+      }
+      ['pointerdown', 'keydown', 'scroll'].forEach(function(evt) {
+        window.addEventListener(evt, loadGtag, { once: true, passive: true });
+      });
+    })();
   </script>
 </head>
 
@@ -357,11 +370,11 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 w-full flex items-center justify-between gap-2">
       <!-- Bên trái: Logo Lập Trình Robot -->
       <a href="#" class="flex items-center gap-2 min-h-[44px] text-decoration-none shrink-0" title="Về đầu trang Lập Trình Robot">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-sm shrink-0">
-          <i class="fa-solid fa-robot text-lg sm:text-xl"></i>
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-700 flex items-center justify-center text-white shadow-sm shrink-0">
+          <svg aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 640 512"><path d="M320 0c17.7 0 32 14.3 32 32v64h120c39.8 0 72 32.2 72 72v272c0 39.8-32.2 72-72 72H168c-39.8 0-72-32.2-72-72V168c0-39.8 32.2-72 72-72h120V32c0-17.7 14.3-32 32-32zM208 384c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zM264 256a40 40 0 1 0-80 0 40 40 0 1 0 80 0zm152 40a40 40 0 1 0 0-80 40 40 0 1 0 0 80zM48 224h16v192H48c-26.5 0-48-21.5-48-48v-96c0-26.5 21.5-48 48-48zm544 0h16c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48h-16V224z"/></svg>
         </div>
         <span class="font-extrabold text-base sm:text-xl text-gray-900 leading-tight whitespace-nowrap">
-          Lập Trình <span class="text-emerald-600">Robot</span>
+          Lập Trình <span class="text-emerald-700">Robot</span>
         </span>
       </a>
 
@@ -382,7 +395,7 @@
         </a>
 
         <a href="#dang-ky"
-          class="inline-flex items-center justify-center min-h-[44px] bg-[#EA580C] hover:bg-[#C2410C] text-white font-bold text-xs sm:text-sm px-3.5 sm:px-5 rounded-xl transition-colors shadow-sm whitespace-nowrap">
+          class="inline-flex items-center justify-center min-h-[44px] bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-xs sm:text-sm px-3.5 sm:px-5 rounded-xl transition-colors shadow-sm whitespace-nowrap">
           Đăng Ký Học Thử
         </a>
       </div>
@@ -415,7 +428,7 @@
             <!-- Nút hành động chính (Hero CTA) -->
             <div class="flex flex-col sm:flex-row gap-3 mb-5">
               <a href="#dang-ky"
-                class="btn-touch w-full sm:w-auto bg-[#EA580C] hover:bg-[#C2410C] text-white shadow-md px-6 py-3.5 rounded-xl text-base sm:text-lg font-extrabold">
+                class="btn-touch w-full sm:w-auto bg-[#C2410C] hover:bg-[#9A3412] text-white shadow-md px-6 py-3.5 rounded-xl text-base sm:text-lg font-extrabold">
                 🎯 Đăng Ký Kiểm Tra Năng Lực Miễn Phí
               </a>
             </div>
@@ -424,8 +437,11 @@
           <div class="lg:col-span-6">
             <!-- Hình ảnh lớp học thực tế -->
             <div class="rounded-2xl overflow-hidden border-2 border-emerald-100 shadow-lg bg-white">
-              <img src="images/seo/class.webp" alt="Lớp học lập trình robot và robotics thực tế cho học sinh tại TP.HCM - Lập Trình Robot"
-                class="w-full h-auto object-cover max-h-[420px]" loading="eager" width="1200" height="630">
+              <img src="images/seo/class-800w.webp"
+                srcset="images/seo/class-480w.webp 480w, images/seo/class-640w.webp 640w, images/seo/class-800w.webp 800w"
+                sizes="(max-width: 1023px) 92vw, 550px"
+                alt="Lớp học lập trình robot và robotics thực tế cho học sinh tại TP.HCM - Lập Trình Robot"
+                class="w-full h-auto object-cover max-h-[420px]" loading="eager" fetchpriority="high" decoding="sync" width="800" height="800">
             </div>
           </div>
         </div>
@@ -463,8 +479,11 @@
 
               <!-- Ảnh minh họa thực tế giai đoạn 7-9 tuổi -->
               <div class="mb-4 rounded-xl overflow-hidden border border-gray-200">
-                <img src="images/seo/class-7-9.webp" alt="Học sinh 7-9 tuổi học lập trình Scratch 3.0 và lắp ráp robot Lego WeDo 2.0"
-                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" width="800" height="450">
+                <img src="images/seo/class-7-9-768w.webp"
+                  srcset="images/seo/class-7-9-480w.webp 480w, images/seo/class-7-9-768w.webp 768w"
+                  sizes="(max-width: 1023px) 92vw, 520px"
+                  alt="Học sinh 7-9 tuổi học lập trình Scratch 3.0 và lắp ráp robot Lego WeDo 2.0"
+                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" decoding="async" width="768" height="487">
               </div>
 
               <!-- Tiêu đề học phần ngữ nghĩa h3 -->
@@ -515,8 +534,11 @@
 
               <!-- Ảnh minh họa thực tế giai đoạn 10-13 tuổi -->
               <div class="mb-4 rounded-xl overflow-hidden border border-gray-200">
-                <img src="images/seo/class-10-13.webp" alt="Học sinh 10-13 tuổi học lập trình Python Pygame và chế tạo thiết bị thông minh"
-                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" width="800" height="450">
+                <img src="images/seo/class-10-13-768w.webp"
+                  srcset="images/seo/class-10-13-480w.webp 480w, images/seo/class-10-13-768w.webp 768w"
+                  sizes="(max-width: 1023px) 92vw, 520px"
+                  alt="Học sinh 10-13 tuổi học lập trình Python Pygame và chế tạo thiết bị thông minh"
+                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" decoding="async" width="768" height="487">
               </div>
 
               <!-- Tiêu đề học phần ngữ nghĩa h3 -->
@@ -563,8 +585,11 @@
 
               <!-- Ảnh minh họa thực tế giai đoạn 13-15 tuổi -->
               <div class="mb-4 rounded-xl overflow-hidden border border-gray-200">
-                <img src="images/seo/class-13-15.webp" alt="Học sinh 13-15 tuổi lập trình vi điều khiển ESP32 MicroPython và chế tạo cánh tay robot"
-                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" width="800" height="450">
+                <img src="images/seo/class-13-15-768w.webp"
+                  srcset="images/seo/class-13-15-480w.webp 480w, images/seo/class-13-15-768w.webp 768w"
+                  sizes="(max-width: 1023px) 92vw, 520px"
+                  alt="Học sinh 13-15 tuổi lập trình vi điều khiển ESP32 MicroPython và chế tạo cánh tay robot"
+                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" decoding="async" width="768" height="487">
               </div>
 
               <!-- Tiêu đề học phần ngữ nghĩa h3 -->
@@ -611,8 +636,11 @@
 
               <!-- Ảnh minh họa thực tế giai đoạn 15-18 tuổi -->
               <div class="mb-4 rounded-xl overflow-hidden border border-gray-200">
-                <img src="images/seo/class-15-18.webp" alt="Học sinh cấp 3 học Trí tuệ nhân tạo AI và luyện thi Chuyên Tin C++"
-                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" width="800" height="450">
+                <img src="images/seo/class-15-18-768w.webp"
+                  srcset="images/seo/class-15-18-480w.webp 480w, images/seo/class-15-18-768w.webp 768w"
+                  sizes="(max-width: 1023px) 92vw, 520px"
+                  alt="Học sinh cấp 3 học Trí tuệ nhân tạo AI và luyện thi Chuyên Tin C++"
+                  class="w-full h-48 sm:h-60 object-cover" loading="lazy" decoding="async" width="768" height="487">
               </div>
 
               <!-- Tiêu đề học phần ngữ nghĩa h3 -->
@@ -669,8 +697,11 @@
 
           <!-- Thẻ 1: Kỹ sư công nghệ trực tiếp đứng lớp -->
           <div class="card-soft overflow-hidden flex flex-col">
-            <img src="images/seo/faq-mentor.webp" alt="Đội ngũ kỹ sư công nghệ trực tiếp giảng dạy khóa học lập trình và robot"
-              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="eager" width="600" height="340">
+            <img src="images/seo/faq-mentor-640w.webp"
+              srcset="images/seo/faq-mentor-480w.webp 480w, images/seo/faq-mentor-640w.webp 640w"
+              sizes="(max-width: 767px) 92vw, 320px"
+              alt="Đội ngũ kỹ sư công nghệ trực tiếp giảng dạy khóa học lập trình và robot"
+              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="lazy" decoding="async" width="640" height="640">
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 mb-2">
@@ -681,15 +712,18 @@
                 </p>
               </div>
               <div class="mt-4 pt-3 border-t border-gray-100 text-emerald-700 font-bold text-sm sm:text-base flex items-center gap-2">
-                <i class="fa-solid fa-check-circle"></i> Giảng viên chuẩn kỹ sư
+                <svg aria-hidden="true" class="w-4 h-4 fill-current shrink-0" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg> Giảng viên chuẩn kỹ sư
               </div>
             </div>
           </div>
 
           <!-- Thẻ 2: Linh hoạt Lớp tiêu chuẩn hoặc Kèm riêng 1-1 -->
           <div class="card-soft overflow-hidden flex flex-col">
-            <img src="images/seo/class.webp" alt="Lớp học lập trình robot trực tiếp tại Quận 12 và kèm riêng 1-1 trực tuyến"
-              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="lazy" width="600" height="340">
+            <img src="images/seo/class-640w.webp"
+              srcset="images/seo/class-480w.webp 480w, images/seo/class-640w.webp 640w"
+              sizes="(max-width: 767px) 92vw, 320px"
+              alt="Lớp học lập trình robot trực tiếp tại Quận 12 và kèm riêng 1-1 trực tuyến"
+              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="lazy" decoding="async" width="640" height="640">
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 mb-2">
@@ -700,15 +734,18 @@
                 </p>
               </div>
               <div class="mt-4 pt-3 border-t border-gray-100 text-emerald-700 font-bold text-sm sm:text-base flex items-center gap-2">
-                <i class="fa-solid fa-check-circle"></i> Linh hoạt giờ học
+                <svg aria-hidden="true" class="w-4 h-4 fill-current shrink-0" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg> Linh hoạt giờ học
               </div>
             </div>
           </div>
 
           <!-- Thẻ 3: Báo cáo video sản phẩm qua Zalo mỗi buổi -->
           <div class="card-soft overflow-hidden flex flex-col">
-            <img src="images/seo/faq-student.webp" alt="Báo cáo tiến độ học tập và video sản phẩm thực hành qua Zalo cho phụ huynh"
-              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="eager" width="600" height="340">
+            <img src="images/seo/faq-student-640w.webp"
+              srcset="images/seo/faq-student-480w.webp 480w, images/seo/faq-student-640w.webp 640w"
+              sizes="(max-width: 767px) 92vw, 320px"
+              alt="Báo cáo tiến độ học tập và video sản phẩm thực hành qua Zalo cho phụ huynh"
+              class="w-full h-44 sm:h-48 object-cover border-b border-gray-200" loading="lazy" decoding="async" width="640" height="640">
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="text-lg sm:text-xl font-extrabold text-gray-900 mb-2">
@@ -719,7 +756,7 @@
                 </p>
               </div>
               <div class="mt-4 pt-3 border-t border-gray-100 text-emerald-700 font-bold text-sm sm:text-base flex items-center gap-2">
-                <i class="fa-solid fa-check-circle"></i> Video thực tế từng buổi
+                <svg aria-hidden="true" class="w-4 h-4 fill-current shrink-0" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg> Video thực tế từng buổi
               </div>
             </div>
           </div>
@@ -745,9 +782,9 @@
         <div class="space-y-5">
 
           <!-- FAQ 1 -->
-          <div class="card-soft p-5 sm:p-7 border-l-8 border-l-emerald-600">
+          <div class="card-soft p-5 sm:p-7 border-l-8 border-l-emerald-700">
             <div class="flex items-start gap-3 mb-2">
-              <span class="inline-block bg-emerald-600 text-white font-extrabold text-sm sm:text-base px-2.5 py-0.5 rounded mt-0.5">HỎI</span>
+              <span class="inline-block bg-emerald-700 text-white font-extrabold text-sm sm:text-base px-2.5 py-0.5 rounded mt-0.5">HỎI</span>
               <h3 class="text-lg sm:text-2xl font-bold text-gray-900 leading-snug">
                 Cháu chưa biết gì về máy tính hay tiếng Anh có theo học được không?
               </h3>
@@ -761,9 +798,9 @@
           </div>
 
           <!-- FAQ 2 -->
-          <div class="card-soft p-5 sm:p-7 border-l-8 border-l-emerald-600">
+          <div class="card-soft p-5 sm:p-7 border-l-8 border-l-emerald-700">
             <div class="flex items-start gap-3 mb-2">
-              <span class="inline-block bg-emerald-600 text-white font-extrabold text-sm sm:text-base px-2.5 py-0.5 rounded mt-0.5">HỎI</span>
+              <span class="inline-block bg-emerald-700 text-white font-extrabold text-sm sm:text-base px-2.5 py-0.5 rounded mt-0.5">HỎI</span>
               <h3 class="text-lg sm:text-2xl font-bold text-gray-900 leading-snug">
                 Học phí và lịch học được sắp xếp như thế nào?
               </h3>
@@ -842,11 +879,11 @@
             <!-- Hidden field đánh dấu nguồn -->
             <input type="hidden" name="source" value="TrangChu_MobileFriendly">
 
-            <!-- Nút gửi biểu mẫu lớn 54px, màu cam #EA580C -->
+            <!-- Nút gửi biểu mẫu lớn 54px, màu cam #C2410C chuẩn tương phản WCAG AA -->
             <button type="submit" id="submitBtn"
-              class="btn-touch w-full bg-[#EA580C] hover:bg-[#C2410C] text-white text-base sm:text-lg font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition-all mt-4">
+              class="btn-touch w-full bg-[#C2410C] hover:bg-[#9A3412] text-white text-base sm:text-lg font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition-all mt-4">
               <span id="btnSpinner" class="hidden mr-2">
-                <i class="fa-solid fa-spinner fa-spin"></i>
+                <svg aria-hidden="true" class="w-5 h-5 animate-spin fill-current" viewBox="0 0 512 512"><path d="M304 48a48 48 0 1 0-96 0 48 48 0 1 0 96 0zm0 416a48 48 0 1 0-96 0 48 48 0 1 0 96 0zM48 304a48 48 0 1 0 0-96 48 48 0 1 0 0 96zm464-48a48 48 0 1 0-96 0 48 48 0 1 0 96 0zM142.9 437A48 48 0 1 0 75 369.1 48 48 0 1 0 142.9 437zm0-294.2A48 48 0 1 0 75 75a48 48 0 1 0 67.9 67.9zM369.1 437A48 48 0 1 0 437 369.1 48 48 0 1 0 369.1 437z"/></svg>
               </span>
               <span id="btnText">🎯 GỬI THÔNG TIN — NHẬN TƯ VẤN MIỄN PHÍ</span>
             </button>
@@ -870,7 +907,7 @@
                 target="_blank" rel="noopener noreferrer"
                 class="flex items-start gap-3 group text-gray-900 hover:text-emerald-700 transition-colors"
                 title="Bấm để xem chỉ đường trên Google Maps">
-                <i class="fa-solid fa-location-dot text-emerald-600 text-xl sm:text-2xl mt-1 shrink-0 group-hover:scale-110 transition-transform"></i>
+                <svg aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-700 fill-current mt-1 shrink-0 group-hover:scale-110 transition-transform" viewBox="0 0 384 512"><path d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/></svg>
                 <div>
                   <strong class="group-hover:underline">Địa chỉ lớp học trực tiếp:</strong><br>
                   <span class="text-emerald-700 font-medium group-hover:underline">Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM.</span>
@@ -879,15 +916,15 @@
               </a>
             </li>
             <li class="flex items-center gap-3">
-              <i class="fa-solid fa-phone text-emerald-600 text-xl sm:text-2xl shrink-0"></i>
+              <svg aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-700 fill-current shrink-0" viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
               <div>
                 <strong>Điện thoại / Zalo tư vấn:</strong>
                 <a href="tel:0915514419" class="inline-flex items-center min-h-[44px] px-2 text-emerald-700 font-bold hover:underline">0915.514.419</a>
-                <span class="text-gray-500 text-sm sm:text-base">(09 155 144 19)</span>
+                <span class="text-gray-600 text-sm sm:text-base">(09 155 144 19)</span>
               </div>
             </li>
             <li class="flex items-start sm:items-center gap-3">
-              <i class="fa-solid fa-envelope text-emerald-600 text-xl sm:text-2xl shrink-0 mt-0.5 sm:mt-0"></i>
+              <svg aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-700 fill-current shrink-0 mt-0.5 sm:mt-0" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
               <div class="min-w-0 flex-1">
                 <strong>Email:</strong>
                 <a href="mailto:LapTrinhRobot.com@gmail.com" class="inline-flex items-center min-h-[44px] px-2 text-emerald-700 font-semibold hover:underline break-all">LapTrinhRobot.com@gmail.com</a>
@@ -902,7 +939,7 @@
               <a href="amlich.html" class="inline-flex items-center min-h-[44px] gap-1.5 text-amber-800 hover:text-amber-900 hover:underline font-bold bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-xl">
                 <span>🧧</span> Lịch Âm &amp; Đếm Ngược Tết
               </a>
-              <a href="pomodoro.html" class="inline-flex items-center min-h-[44px] gap-1.5 text-rose-600 hover:text-rose-700 hover:underline font-bold bg-rose-50 border border-rose-200 px-3 py-1.5 rounded-xl">
+              <a href="pomodoro.html" class="inline-flex items-center min-h-[44px] gap-1.5 text-rose-700 hover:text-rose-800 hover:underline font-bold bg-rose-50 border border-rose-200 px-3 py-1.5 rounded-xl">
                 <span>🍅</span> Đồng hồ Pomodoro
               </a>
               <a href="tin10.html" class="inline-flex items-center min-h-[44px] px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 font-semibold">Luyện thi Chuyên Tin C++ (Lớp 10)</a>
@@ -925,11 +962,11 @@
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-gray-200">
         
         <div class="flex items-center gap-3">
-          <div class="w-11 h-11 rounded-xl bg-emerald-600 flex items-center justify-center text-white text-xl shadow-sm shrink-0">
-            <i class="fa-solid fa-robot"></i>
+          <div class="w-11 h-11 rounded-xl bg-emerald-700 flex items-center justify-center text-white text-xl shadow-sm shrink-0">
+            <svg aria-hidden="true" class="w-6 h-6 fill-current" viewBox="0 0 640 512"><path d="M320 0c17.7 0 32 14.3 32 32v64h120c39.8 0 72 32.2 72 72v272c0 39.8-32.2 72-72 72H168c-39.8 0-72-32.2-72-72V168c0-39.8 32.2-72 72-72h120V32c0-17.7 14.3-32 32-32zM208 384c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zm96 0c-8.8 0-16 7.2-16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16h-32zM264 256a40 40 0 1 0-80 0 40 40 0 1 0 80 0zm152 40a40 40 0 1 0 0-80 40 40 0 1 0 0 80zM48 224h16v192H48c-26.5 0-48-21.5-48-48v-96c0-26.5 21.5-48 48-48zm544 0h16c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48h-16V224z"/></svg>
           </div>
           <div>
-            <span class="font-extrabold text-xl text-gray-900">Lập Trình <span class="text-emerald-600">Robot</span></span>
+            <span class="font-extrabold text-xl text-gray-900">Lập Trình <span class="text-emerald-700">Robot</span></span>
             <p class="text-sm text-gray-600">Nền tảng công nghệ vững chắc cho tương lai con cháu</p>
           </div>
         </div>
@@ -941,15 +978,15 @@
           </p>
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             <a href="https://youtube.com/@LapTrinhROBOT_com" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm sm:text-base shadow-sm transition-colors"
+              class="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-5 py-2.5 rounded-xl bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base shadow-sm transition-colors"
               title="Xem video lớp học trên kênh YouTube Lập Trình Robot">
-              <i class="fa-brands fa-youtube text-xl"></i>
+              <svg aria-hidden="true" class="w-5 h-5 fill-current shrink-0" viewBox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
               <span>Xem Video trên YouTube</span>
             </a>
             <a href="https://facebook.com/laptrinhrobots" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-5 py-2.5 rounded-xl bg-[#1877F2] hover:bg-blue-700 text-white font-bold text-sm sm:text-base shadow-sm transition-colors"
+              class="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-5 py-2.5 rounded-xl bg-[#155EC2] hover:bg-[#104A9B] text-white font-bold text-sm sm:text-base shadow-sm transition-colors"
               title="Xem hoạt động lớp học trên Facebook Lập Trình Robot">
-              <i class="fa-brands fa-facebook-f text-lg"></i>
+              <svg aria-hidden="true" class="w-4 h-4 fill-current shrink-0" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg>
               <span>Xem Hoạt Động Facebook</span>
             </a>
           </div>
@@ -959,8 +996,8 @@
       <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-600">
         <p>&copy; 2026 Lập Trình Robot. Bản quyền được bảo hộ.</p>
         <div class="flex flex-wrap gap-1 sm:gap-2 items-center justify-center">
-          <a href="amlich.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-amber-700 hover:underline font-semibold text-amber-800 gap-1"><span>🧧</span> Lịch Âm &amp; Tết</a>
-          <a href="pomodoro.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-rose-600 hover:underline font-semibold text-rose-600 gap-1"><span>🍅</span> Pomodoro</a>
+          <a href="amlich.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-amber-800 hover:underline font-semibold text-amber-800 gap-1"><span>🧧</span> Lịch Âm &amp; Tết</a>
+          <a href="pomodoro.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-rose-800 hover:underline font-semibold text-rose-700 gap-1"><span>🍅</span> Pomodoro</a>
           <a href="lien-he.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-emerald-700 hover:underline font-semibold text-emerald-800">📋 Liên Hệ &amp; Học Phí</a>
           <a href="privacy.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-emerald-700 hover:underline">Chính sách bảo mật</a>
           <a href="terms.html" class="inline-flex items-center min-h-[44px] px-2.5 hover:text-emerald-700 hover:underline">Điều khoản dịch vụ</a>
@@ -981,9 +1018,9 @@
       <span>💬 Zalo</span>
     </a>
 
-    <!-- Nút phải (Xanh lá #059669, chữ trắng 17px đậm): Phone -->
+    <!-- Nút phải (Xanh lá #047857, chữ trắng 17px đậm): Phone -->
     <a href="tel:0915514419"
-      class="bg-[#059669] active:bg-emerald-800 text-white font-bold text-[17px] rounded-xl flex items-center justify-center gap-1.5 shadow-sm text-decoration-none">
+      class="bg-[#047857] active:bg-emerald-900 text-white font-bold text-[17px] rounded-xl flex items-center justify-center gap-1.5 shadow-sm text-decoration-none">
       <span>📞 Phone</span>
     </a>
   </aside>
@@ -991,15 +1028,15 @@
   <!-- Nút liên hệ góc trên Desktop (>= 768px) -->
   <div class="hidden md:flex fixed right-6 bottom-6 z-50 flex-col gap-3">
     <a href="https://zalo.me/0915514419" target="_blank" rel="noopener noreferrer"
-      class="flex items-center gap-2.5 bg-[#0068FF] hover:bg-blue-600 text-white font-bold text-base px-5 py-3 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+      class="flex items-center gap-2.5 bg-[#0068FF] hover:bg-blue-700 text-white font-bold text-base px-5 py-3 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
       title="Nhắn tin qua Zalo">
       <span class="w-7 h-7 rounded-full bg-white text-[#0068FF] flex items-center justify-center font-extrabold text-sm">Z</span>
       <span>Nhắn Zalo: 0915.514.419</span>
     </a>
     <a href="tel:0915514419"
-      class="flex items-center gap-2.5 bg-[#059669] hover:bg-emerald-700 text-white font-bold text-base px-5 py-3 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+      class="flex items-center gap-2.5 bg-[#047857] hover:bg-emerald-900 text-white font-bold text-base px-5 py-3 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
       title="Gọi điện thoại tư vấn">
-      <i class="fa-solid fa-phone text-base"></i>
+      <svg aria-hidden="true" class="w-4 h-4 fill-current shrink-0" viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
       <span>Gọi Hotline: 0915.514.419</span>
     </a>
   </div>

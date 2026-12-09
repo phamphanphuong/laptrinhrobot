@@ -1,0 +1,24 @@
+# Lập Trình Robot (laptrinhrobot.com)
+
+> Trung tâm đào tạo Lập Trình, Robotics và STEM chuẩn quốc tế CSTA cho học sinh từ 7–18 tuổi tại Quận 12, TP.HCM và trực tuyến.
+
+## Thông Tin Liên Hệ
+- Địa chỉ: Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM
+- Điện thoại / Zalo: 0915.514.419 (09 155 144 19)
+- Email: LapTrinhRobot.com@gmail.com
+- Website: https://laptrinhrobot.com/
+
+## Chương Trình Đào Tạo Theo Độ Tuổi
+- [Lộ trình 7–9 tuổi: Scratch 3.0 & Robot Lego WeDo 2.0](https://laptrinhrobot.com/scratch_curriculum_portal.html): Lập trình kéo thả, lắp ráp robot thông minh.
+- [Lộ trình Lego WeDo 2.0](https://laptrinhrobot.com/wedo_2_0_curriculum_portal.html): Thực hành cơ khí và cảm biến Lego WeDo 2.0.
+- [Lộ trình 10–13 tuổi: Python & Pygame](https://laptrinhrobot.com/pygame_curriculum_portal.html): Lập trình Python, game 2D, mạch điện tử Pico và luyện thi PCEP.
+- [Lộ trình 13–15 tuổi: ESP32 MicroPython & IoT](https://laptrinhrobot.com/esp32_iot_curriculum_portal.html): Chế tạo robot, điều khiển WiFi/IoT và luyện thi PCAP.
+- [Lộ trình 15–18 tuổi: AI & Khoa học máy tính](https://laptrinhrobot.com/course-15-18.html): AP Computer Science, Trí tuệ nhân tạo (AI) và portfolio.
+- [Luyện thi Chuyên Tin C++ Lớp 10](https://laptrinhrobot.com/tin10.html): Cấu trúc dữ liệu, giải thuật và đề thi Chuyên Tin.
+
+## Trang Thông Tin & Tiện Ích
+- [Liên Hệ & Học Phí](https://laptrinhrobot.com/lien-he.html)
+- [Thư viện đề thi Chuyên Tin](https://laptrinhrobot.com/competition.html)
+- [Vật lý thực nghiệm IGCSE](https://laptrinhrobot.com/physics.html)
+- [Đồng hồ Pomodoro](https://laptrinhrobot.com/pomodoro.html)
+- [Lịch Âm & Đếm Ngược Tết](https://laptrinhrobot.com/amlich.html)
