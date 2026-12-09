@@ -19,6 +19,7 @@
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="theme-color" content="#047857">
   <link rel="canonical" href="https://laptrinhrobot.com/">
+  <link rel="ard" href="/.well-known/ard.json">
   <link rel="preload" as="image" href="images/seo/class-660w.webp"
     imagesrcset="images/seo/class-480w.webp 480w, images/seo/class-660w.webp 660w, images/seo/class-800w.webp 800w"
     imagesizes="(max-width: 1023px) 92vw, 550px" fetchpriority="high">
@@ -48,23 +49,54 @@
         "@type": ["EducationalOrganization", "LocalBusiness"],
         "@id": "https://laptrinhrobot.com/#organization",
         "name": "Lập Trình Robot",
+        "alternateName": "LapTrinhRobot.com",
         "url": "https://laptrinhrobot.com/",
         "logo": "https://laptrinhrobot.com/favicon.svg",
         "image": "https://laptrinhrobot.com/images/seo/class.webp",
-        "description": "Trung tâm Lập Trình Robot tại TP.HCM chuyên đào tạo Coding, Robotics, STEM chuẩn CSTA từ 7-18 tuổi. Lộ trình Scratch, Python, ESP32 IoT, luyện thi Chuyên Tin C++.",
-        "telephone": "0915514419",
+        "description": "Trung tâm Lập Trình Robot tại Quận 12, TP.HCM chuyên đào tạo Coding, Robotics, STEM chuẩn CSTA từ 7-18 tuổi. Lộ trình Scratch, Lego WeDo 2.0, Python, ESP32 IoT, AI và luyện thi Chuyên Tin C++.",
+        "telephone": "+84915514419",
         "email": "LapTrinhRobot.com@gmail.com",
-        "priceRange": "$$",
+        "priceRange": "100.000đ - 500.000đ",
+        "hasMap": "https://maps.app.goo.gl/ww659skBdHiN7NkD7",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12",
+          "streetAddress": "Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12",
           "addressLocality": "TP. Hồ Chí Minh",
           "addressRegion": "Hồ Chí Minh",
           "addressCountry": "VN"
         },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 10.8434638,
+          "longitude": 106.6255665
+        },
+        "areaServed": [
+          { "@type": "City", "name": "TP. Hồ Chí Minh" },
+          { "@type": "AdministrativeArea", "name": "Quận 12" },
+          { "@type": "Country", "name": "Việt Nam" }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+84915514419",
+          "contactType": "customer service",
+          "availableLanguage": ["Vietnamese"]
+        },
+        "knowsAbout": [
+          "Scratch 3.0",
+          "Lego WeDo 2.0",
+          "Python",
+          "Pygame",
+          "ESP32 MicroPython",
+          "Internet of Things (IoT)",
+          "C++",
+          "AP Computer Science",
+          "Artificial Intelligence",
+          "Robotics STEM CSTA"
+        ],
         "sameAs": [
           "https://facebook.com/laptrinhrobots",
-          "https://youtube.com/@LapTrinhROBOT_com"
+          "https://youtube.com/@LapTrinhROBOT_com",
+          "https://maps.app.goo.gl/ww659skBdHiN7NkD7"
         ]
       },
       {
@@ -82,45 +114,121 @@
         "@type": "Course",
         "@id": "https://laptrinhrobot.com/#course-scratch",
         "name": "Khóa Học Lập Trình Scratch 3.0 & Robot Lego WeDo 2.0",
-        "description": "Khóa học lập trình kéo thả Scratch 3.0 và lắp ráp robot Lego WeDo thông minh cho trẻ từ 7-9 tuổi chuẩn CSTA.",
+        "description": "Khóa học lập trình kéo thả Scratch 3.0 và lắp ráp robot Lego WeDo 2.0 thông minh cho trẻ từ 7-9 tuổi (Lớp 2 - Lớp 4) chuẩn CSTA.",
         "provider": {
           "@id": "https://laptrinhrobot.com/#organization"
         },
         "educationalLevel": "Beginner (7-9 tuổi)",
-        "url": "https://laptrinhrobot.com/scratch_curriculum_portal.html"
+        "inLanguage": "vi",
+        "url": "https://laptrinhrobot.com/scratch_curriculum_portal.html",
+        "hasCourseInstance": [
+          {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "location": { "@id": "https://laptrinhrobot.com/#organization" }
+          },
+          {
+            "@type": "CourseInstance",
+            "courseMode": "online"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "category": "Học nhóm 3-8 học sinh",
+          "priceCurrency": "VND",
+          "price": "100000",
+          "url": "https://laptrinhrobot.com/lien-he.html"
+        }
       },
       {
         "@type": "Course",
         "@id": "https://laptrinhrobot.com/#course-python",
         "name": "Khóa Học Lập Trình Python & Thiết Kế Game Pygame",
-        "description": "Khóa học ngôn ngữ lập trình Python, tư duy giải thuật toán, phát triển game 2D Pygame và thiết bị thông minh cho học sinh 10-13 tuổi.",
+        "description": "Khóa học ngôn ngữ lập trình Python (24 buổi), tư duy giải thuật, phát triển game 2D Pygame, mạch Pico và luyện thi chứng chỉ PCEP cho học sinh 10-13 tuổi.",
         "provider": {
           "@id": "https://laptrinhrobot.com/#organization"
         },
         "educationalLevel": "Intermediate (10-13 tuổi)",
-        "url": "https://laptrinhrobot.com/pygame_curriculum_portal.html"
+        "inLanguage": "vi",
+        "url": "https://laptrinhrobot.com/pygame_curriculum_portal.html",
+        "hasCourseInstance": [
+          {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "location": { "@id": "https://laptrinhrobot.com/#organization" }
+          },
+          {
+            "@type": "CourseInstance",
+            "courseMode": "online"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "category": "Học nhóm 3-8 học sinh",
+          "priceCurrency": "VND",
+          "price": "100000",
+          "url": "https://laptrinhrobot.com/lien-he.html"
+        }
       },
       {
         "@type": "Course",
         "@id": "https://laptrinhrobot.com/#course-esp32",
         "name": "Khóa Học Lập Trình Vi Điều Khiển ESP32 MicroPython & IoT",
-        "description": "Khóa học chế tạo robot chuyên sâu, lập trình vi điều khiển ESP32 kết nối WiFi/Bluetooth qua MicroPython, hệ sinh thái IoT cho học sinh 13-15 tuổi.",
+        "description": "Khóa học chế tạo robot chuyên sâu (48 buổi), lập trình vi điều khiển ESP32 kết nối WiFi/Bluetooth qua MicroPython, hệ sinh thái IoT và luyện thi PCAP cho học sinh 13-15 tuổi.",
         "provider": {
           "@id": "https://laptrinhrobot.com/#organization"
         },
         "educationalLevel": "Advanced (13-15 tuổi)",
-        "url": "https://laptrinhrobot.com/esp32_iot_curriculum_portal.html"
+        "inLanguage": "vi",
+        "url": "https://laptrinhrobot.com/esp32_iot_curriculum_portal.html",
+        "hasCourseInstance": [
+          {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "location": { "@id": "https://laptrinhrobot.com/#organization" }
+          },
+          {
+            "@type": "CourseInstance",
+            "courseMode": "online"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "category": "Học nhóm 3-8 học sinh",
+          "priceCurrency": "VND",
+          "price": "100000",
+          "url": "https://laptrinhrobot.com/lien-he.html"
+        }
       },
       {
         "@type": "Course",
         "@id": "https://laptrinhrobot.com/#course-cpp",
-        "name": "Khóa Học Luyện Thi Chuyên Tin C++ & Cấu Trúc Dữ Liệu Giải Thuật",
-        "description": "Khóa học lập trình C++ nâng cao, cấu trúc dữ liệu và giải thuật luyện thi chuyên Tin vào lớp 10, kỳ thi Học sinh giỏi các cấp cho học sinh 14-18 tuổi.",
+        "name": "Khóa Học AI & Luyện Thi Chuyên Tin C++ (15-18 Tuổi)",
+        "description": "Khóa học Khoa học máy tính AP chuẩn Mỹ, Trí tuệ nhân tạo (AI) chứng chỉ Microsoft và cấu trúc dữ liệu giải thuật C++ luyện thi chuyên Tin lớp 10 cho học sinh 15-18 tuổi.",
         "provider": {
           "@id": "https://laptrinhrobot.com/#organization"
         },
-        "educationalLevel": "Advanced (14-18 tuổi)",
-        "url": "https://laptrinhrobot.com/tin10.html"
+        "educationalLevel": "Advanced (15-18 tuổi)",
+        "inLanguage": "vi",
+        "url": "https://laptrinhrobot.com/tin10.html",
+        "hasCourseInstance": [
+          {
+            "@type": "CourseInstance",
+            "courseMode": "onsite",
+            "location": { "@id": "https://laptrinhrobot.com/#organization" }
+          },
+          {
+            "@type": "CourseInstance",
+            "courseMode": "online"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "category": "Học nhóm 3-8 học sinh",
+          "priceCurrency": "VND",
+          "price": "100000",
+          "url": "https://laptrinhrobot.com/lien-he.html"
+        }
       },
       {
         "@type": "FAQPage",
@@ -128,10 +236,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Cháu ở nhà chỉ quen dùng điện thoại, chưa biết gì về máy tính hay tiếng Anh thì có theo học được không?",
+            "name": "Cháu chưa biết gì về máy tính hay tiếng Anh có theo học được không?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hoàn toàn học được. Với các cháu mới bắt đầu, thầy cô sẽ hướng dẫn từ những thao tác cơ bản nhất bằng hình ảnh tiếng Việt trực quan, vừa học vừa lắp ráp mô hình thật nên các cháu bắt nhịp rất nhanh."
+              "text": "Hoàn toàn học được. Thầy cô hướng dẫn từ đầu bằng hình ảnh tiếng Việt trực quan, vừa học vừa lắp ráp mô hình thật nên các cháu bắt nhịp rất nhanh."
             }
           },
           {
@@ -139,7 +247,15 @@
             "name": "Học phí và lịch học được sắp xếp như thế nào?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Trước khi đăng ký, thầy cô sẽ kiểm tra năng lực tư duy miễn phí cho cháu để tư vấn đúng cấp độ và báo mức học phí phù hợp nhất, giúp gia đình tiết kiệm thời gian và chi phí."
+              "text": "Thầy cô sẽ kiểm tra năng lực tư duy miễn phí cho cháu trước để tư vấn đúng cấp độ và mức học phí phù hợp nhất (lớp nhóm 3-8 học sinh từ 100.000đ/giờ, dạy kèm 1:1 tại trung tâm 200.000đ/1.5 giờ, dạy kèm 1:1 tận nhà 500.000đ/1.5 giờ)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ai trực tiếp giảng dạy và phụ huynh theo dõi tiến độ học của con bằng cách nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "100% lớp học do kỹ sư công nghệ trực tiếp đứng lớp, không dùng sinh viên dạy thêm. Sau mỗi buổi học, thầy cô gửi báo cáo tiến độ và video sản phẩm thực hành thực tế qua Zalo cho phụ huynh."
             }
           }
         ]

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0",
+  "name": "Lập Trình Robot",
+  "description": "Trung tâm đào tạo Lập Trình, Robotics và STEM chuẩn quốc tế CSTA cho học sinh từ 7-18 tuổi tại Quận 12, TP.HCM và trực tuyến.",
+  "url": "https://laptrinhrobot.com/",
+  "contact": {
+    "telephone": "+84915514419",
+    "email": "LapTrinhRobot.com@gmail.com",
+    "address": "Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM"
+  },
+  "resources": [
+    {
+      "name": "Trang chủ Lập Trình Robot",
+      "url": "https://laptrinhrobot.com/",
+      "type": "webpage"
+    },
+    {
+      "name": "Liên Hệ & Bảng Giá Học Phí",
+      "url": "https://laptrinhrobot.com/lien-he.html",
+      "type": "webpage"
+    },
+    {
+      "name": "Giáo Trình Scratch 3.0",
+      "url": "https://laptrinhrobot.com/scratch_curriculum_portal.html",
+      "type": "course"
+    },
+    {
+      "name": "Giáo Trình LEGO WeDo 2.0",
+      "url": "https://laptrinhrobot.com/wedo_2_0_curriculum_portal.html",
+      "type": "course"
+    },
+    {
+      "name": "Giáo Trình Python & Pygame (24 Buổi)",
+      "url": "https://laptrinhrobot.com/pygame_curriculum_portal.html",
+      "type": "course"
+    },
+    {
+      "name": "Giáo Trình ESP32 & IoT MicroPython (48 Buổi)",
+      "url": "https://laptrinhrobot.com/esp32_iot_curriculum_portal.html",
+      "type": "course"
+    },
+    {
+      "name": "Luyện Thi Chuyên Tin C++ Lớp 10",
+      "url": "https://laptrinhrobot.com/tin10.html",
+      "type": "course"
+    },
+    {
+      "name": "LLMs Context Summary",
+      "url": "https://laptrinhrobot.com/llms.txt",
+      "type": "documentation"
+    },
+    {
+      "name": "LLMs Full Context",
+      "url": "https://laptrinhrobot.com/llms-full.txt",
+      "type": "documentation"
+    },
+    {
+      "name": "Sitemap",
+      "url": "https://laptrinhrobot.com/sitemap.xml",
+      "type": "sitemap"
+    }
+  ]
+}

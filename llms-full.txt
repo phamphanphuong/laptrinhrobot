@@ -1,0 +1,73 @@
+# Lập Trình Robot (laptrinhrobot.com) — Tài Liệu Đầy Đủ Cho AI Search
+
+> Trung tâm đào tạo Lập Trình, Robotics và STEM chuẩn quốc tế CSTA cho học sinh từ 7–18 tuổi tại Quận 12, TP.HCM và trực tuyến (1-1 hoặc nhóm nhỏ).
+
+## 1. Tổng Quan & Điểm Khác Biệt
+- **Tên trung tâm:** Lập Trình Robot (`https://laptrinhrobot.com/`)
+- **Đối tượng học viên:** Học sinh từ 7 đến 18 tuổi (Lớp 2 đến Lớp 12)
+- **Giảng viên:** 100% kỹ sư công nghệ trực tiếp đứng lớp (không dùng sinh viên dạy thêm).
+- **Hình thức học:** Học trực tiếp tại Quận 12 (TP.HCM), học Online 1-1 tại nhà, hoặc dạy kèm 1-1 tận nhà tại TP.HCM.
+- **Theo dõi tiến độ:** Gửi báo cáo tiến độ học tập và video sản phẩm thực hành thực tế qua Zalo sau mỗi buổi học.
+- **Kiểm tra đầu vào:** Miễn phí kiểm tra năng lực tư duy và học thử trước khi xếp lớp.
+
+## 2. Địa Chỉ, Liên Hệ & Kênh Chính Thức
+- **Địa chỉ lớp học trực tiếp:** Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM
+- **Google Maps:** https://maps.app.goo.gl/ww659skBdHiN7NkD7 (Tọa độ: 10.8434638, 106.6255665)
+- **Hotline / Zalo tư vấn:** 0915.514.419 (09 155 144 19)
+- **Email:** LapTrinhRobot.com@gmail.com
+- **YouTube:** https://youtube.com/@LapTrinhROBOT_com
+- **Facebook:** https://facebook.com/laptrinhrobots
+
+## 3. Bảng Giá Học Phí Tham Khảo
+Nguồn chính thức: https://laptrinhrobot.com/lien-he.html
+1. **Học Chung (Lớp chuẩn 3 – 8 học sinh):** 100.000đ / 1 tiếng (học trực tiếp tại trung tâm, lịch cố định, thi đấu mini Robotic).
+2. **Dạy Kèm 1:1 Tại Trung Tâm (1 Thầy 1 Trò):** 200.000đ / 1.5 tiếng (cá nhân hóa theo năng lực, hỗ trợ bài tập trên trường).
+3. **Dạy Kèm 1:1 Tận Nhà (khu vực TP.HCM):** 500.000đ / 1.5 tiếng (giáo viên đến tận nhà, mang bộ Kit thực hành tận cửa, lịch linh hoạt).
+
+## 4. Lộ Trình 4 Độ Tuổi Chuẩn Quốc Tế CSTA
+
+### Giai đoạn 1: 7 – 9 Tuổi (Lớp 2 – Lớp 4) — Khởi Động
+- **Nội dung học:** Lập trình kéo thả Scratch 3.0 (chuẩn MIT) và lắp ráp robot thông minh LEGO WeDo 2.0 (chuẩn NGSS).
+- **Sản phẩm thực hành:** Tự làm phim hoạt hình, trò chơi tương tác và robot biết né vật cản.
+- **Kết quả:** Rèn tính kiên nhẫn, tư duy logic và thói quen tự học; phù hợp cả học sinh chưa biết máy tính hay tiếng Anh.
+- **Giáo trình:**
+  - Scratch 3.0: https://laptrinhrobot.com/scratch_curriculum_portal.html
+  - LEGO WeDo 2.0: https://laptrinhrobot.com/wedo_2_0_curriculum_portal.html
+  - Tổng quan độ tuổi: https://laptrinhrobot.com/course-7-9.html
+
+### Giai đoạn 2: 10 – 13 Tuổi (Lớp 5 – Lớp 8) — Khởi Tạo Đam Mê
+- **Nội dung học:** Ngôn ngữ lập trình Python, phát triển game 2D bằng Pygame (24 buổi) và mạch điện tử thông minh (Pico).
+- **Sản phẩm thực hành:** Tự tạo game 2D trên máy tính và mô hình nhà thông minh.
+- **Chứng chỉ mục tiêu:** Luyện thi chứng chỉ lập trình Python quốc tế PCEP.
+- **Giáo trình:**
+  - Python & Pygame (24 buổi): https://laptrinhrobot.com/pygame_curriculum_portal.html
+  - Tổng quan độ tuổi: https://laptrinhrobot.com/course-10-13.html
+
+### Giai đoạn 3: 13 – 15 Tuổi (Lớp 8 – Lớp 10) — Lập Trình Chuyên Nghiệp & IoT
+- **Nội dung học:** Lập trình vi điều khiển ESP32 kết nối WiFi/Bluetooth qua MicroPython và hệ sinh thái IoT (48 buổi).
+- **Sản phẩm thực hành:** Chế tạo cánh tay robot gắp vật và ứng dụng điều khiển từ xa qua WiFi.
+- **Chứng chỉ mục tiêu:** Luyện thi chứng chỉ lập trình viên Python quốc tế PCAP.
+- **Giáo trình:**
+  - ESP32 & IoT MicroPython (48 buổi): https://laptrinhrobot.com/esp32_iot_curriculum_portal.html
+  - Tổng quan độ tuổi: https://laptrinhrobot.com/course-13-15.html
+
+### Giai đoạn 4: 15 – 18 Tuổi (Học Sinh Cấp 3) — Khoa Học Máy Tính, AI & Chuyên Tin
+- **Nội dung học:** Khoa học máy tính AP chuẩn Mỹ, Trí tuệ nhân tạo (AI) và cấu trúc dữ liệu – giải thuật C++.
+- **Sản phẩm thực hành:** Hoàn thiện bộ hồ sơ dự án khoa học cá nhân (Portfolio).
+- **Chứng chỉ mục tiêu:** Chứng chỉ AP đại học, chứng chỉ AI quốc tế từ Microsoft, luyện thi Chuyên Tin C++ vào lớp 10 và Học sinh giỏi.
+- **Giáo trình & Tài nguyên:**
+  - Lộ trình 15–18 tuổi: https://laptrinhrobot.com/course-15-18.html
+  - Luyện thi Chuyên Tin C++ lớp 10: https://laptrinhrobot.com/tin10.html
+  - Thư viện đề thi Chuyên Tin: https://laptrinhrobot.com/competition.html
+
+## 5. Tài Nguyên & Tiện Ích Học Tập Miễn Phí
+- **Vật lý thực nghiệm IGCSE:** https://laptrinhrobot.com/physics.html
+- **Python ứng dụng Xây dựng:** https://laptrinhrobot.com/python-xay-dung/index.html
+- **Đồng hồ Pomodoro tập trung học tập:** https://laptrinhrobot.com/pomodoro.html
+- **Lịch Âm & Đếm Ngược Tết:** https://laptrinhrobot.com/amlich.html
+
+## 6. Câu Hỏi Thường Gặp (FAQ)
+- **Cháu chưa biết gì về máy tính hay tiếng Anh có theo học được không?**
+  Hoàn toàn học được. Thầy cô hướng dẫn từ những thao tác cơ bản nhất bằng hình ảnh tiếng Việt trực quan, vừa học vừa lắp ráp mô hình thật.
+- **Học phí và lịch học được sắp xếp như thế nào?**
+  Thầy cô kiểm tra năng lực tư duy miễn phí trước để tư vấn đúng cấp độ và báo mức học phí phù hợp (từ 100.000đ/giờ cho lớp nhóm 3–8 học sinh).
