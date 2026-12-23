@@ -1,6 +1,6 @@
 /* ==========================================================================
- * Lập Trình Robot (laptrinhrobot.com) — Unified Brand Design System
- * Single Source of Truth for Typography, Color Tokens, Contrast & Surfaces
+ * Lập Trình Robot (laptrinhrobot.com) — Unified Brand Design System (v4)
+ * Single Source of Truth for Typography, Color Tokens, Contrast, Light & Dark Mode
  * Does NOT alter page content, copy, or functional layouts.
  * ========================================================================== */
 
@@ -29,7 +29,7 @@
   --ltr-surface: #ffffff;
   --ltr-canvas: #f8faf9;
 
-  /* Unified Typography System (33/43 core pages standard) */
+  /* Unified Typography System (43/43 pages standard) */
   --ltr-font-heading: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --ltr-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --ltr-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -51,20 +51,14 @@ body {
   font-family: var(--ltr-font-sans);
 }
 
-h1,
-h2,
-h3,
-h4,
+h1, h2, h3, h4,
 .font-heading,
 .font-display {
   font-family: var(--ltr-font-heading) !important;
   text-wrap: balance;
 }
 
-code,
-pre,
-kbd,
-samp,
+code, pre, kbd, samp,
 .font-mono {
   font-family: var(--ltr-font-mono) !important;
 }
@@ -94,7 +88,7 @@ a,
   transition-timing-function: var(--ltr-ease);
 }
 
-/* Subtle Brand-Tinted Scrollbar (WebKit / Chromium) */
+/* Subtle Brand-Tinted Scrollbar */
 ::-webkit-scrollbar {
   width: 9px;
   height: 9px;
@@ -148,17 +142,13 @@ a,
   border-color: var(--ltr-primary) !important;
 }
 
-/* Consistent Brand Wordmark Polish */
 header a[href="/"],
 header a[href="index.html"],
 header a[href="#top"] {
   letter-spacing: -0.015em;
 }
 
-/* Prevent accidental horizontal overflow from code blocks / wide tables */
-img,
-video,
-svg {
+img, video, svg {
   max-width: 100%;
 }
 
@@ -167,10 +157,7 @@ svg {
   html {
     scroll-behavior: auto !important;
   }
-
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -246,14 +233,13 @@ svg {
     left: 12px;
     bottom: 76px;
   }
-
   .ltr-controls--with-bot {
     bottom: 82px;
   }
 }
 
 /* ==========================================================================
- * Unified DARK Mode (applies cleanly to light-origin pages)
+ * COMPREHENSIVE DARK MODE (covers ALL light surfaces, opacity variants & pastels)
  * ========================================================================== */
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -273,7 +259,7 @@ html[data-theme="dark"] ::selection {
 }
 
 html[data-theme="dark"] .ltr-controls {
-  background: rgba(17, 27, 24, 0.92);
+  background: rgba(17, 27, 24, 0.94);
   border-color: #263a33;
 }
 
@@ -290,87 +276,310 @@ html[data-theme="dark"] .ltr-ctrl-divider {
   background: #263a33;
 }
 
-/* Adapt light-origin pages when Dark mode is selected */
-html[data-theme="dark"][data-page-origin="light"] body {
+/* Page canvas & core structural wrappers */
+html[data-theme="dark"] body {
   background-color: #0b1210 !important;
   color: #e5ece8 !important;
 }
 
-html[data-theme="dark"][data-page-origin="light"] header,
-html[data-theme="dark"][data-page-origin="light"] nav,
-html[data-theme="dark"][data-page-origin="light"] .bg-white,
-html[data-theme="dark"][data-page-origin="light"] .mobile-sticky-bottom {
+html[data-theme="dark"][data-page-origin="light"] main,
+html[data-theme="dark"][data-page-origin="light"] section,
+html[data-theme="dark"][data-page-origin="light"] article {
+  border-color: #20312b !important;
+}
+
+/* Pure white & high-opacity white surfaces (keep bg-white/5, /10, /20 glass pills intact!) */
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-white\/95,
+html[data-theme="dark"] .bg-white\/90,
+html[data-theme="dark"] .bg-white\/85,
+html[data-theme="dark"] .bg-white\/80,
+html[data-theme="dark"] .bg-white\/75,
+html[data-theme="dark"] .bg-white\/70,
+html[data-theme="dark"] .mobile-sticky-bottom,
+html[data-theme="dark"] [style*="background: #FFFFFF"],
+html[data-theme="dark"] [style*="background: #ffffff"],
+html[data-theme="dark"] [style*="background:#fff"],
+html[data-theme="dark"] [style*="background: white"],
+html[data-theme="dark"] [style*="background-color: #ffffff"],
+html[data-theme="dark"] [style*="background-color: #fff"],
+html[data-theme="dark"] [style*="background-color: white"] {
   background-color: #111b18 !important;
   border-color: #20312b !important;
 }
 
-html[data-theme="dark"][data-page-origin="light"] .bg-gray-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-slate-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-emerald-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-green-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-primary-50,
-html[data-theme="dark"][data-page-origin="light"] [class*="bg-gradient-to-"] {
-  background-color: #101b17 !important;
+/* Neutral light cards & section bands (-50, -100, -200 including opacity variants & custom site card classes) */
+html[data-theme="dark"] .card-soft,
+html[data-theme="dark"] .soft-card,
+html[data-theme="dark"] .glass-card,
+html[data-theme="dark"] .glass-panel,
+html[data-theme="dark"] .bg-\[\#F4F8F6\],
+html[data-theme="dark"] [class*="bg-gray-50"],
+html[data-theme="dark"] [class*="bg-slate-50"],
+html[data-theme="dark"] [class*="bg-zinc-50"],
+html[data-theme="dark"] [class*="bg-neutral-50"],
+html[data-theme="dark"] [class*="bg-stone-50"],
+html[data-theme="dark"] [class*="bg-gradient-to-"]:not(.bg-clip-text):not(.text-transparent),
+html[data-theme="dark"] [style*="background-color: #f0fdf4"],
+html[data-theme="dark"] [style*="background-color: #fefce8"],
+html[data-theme="dark"] [style*="background: #f0fdf4"],
+html[data-theme="dark"] [style*="background: #fefce8"] {
+  background-color: #101a17 !important;
   background-image: none !important;
   border-color: #20312b !important;
 }
 
-html[data-theme="dark"][data-page-origin="light"] .bg-gray-100,
-html[data-theme="dark"][data-page-origin="light"] .bg-slate-100,
-html[data-theme="dark"][data-page-origin="light"] .bg-orange-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-blue-50,
-html[data-theme="dark"][data-page-origin="light"] .bg-amber-50 {
-  background-color: #172621 !important;
+/* Clear light radial/linear body backgrounds & hero-panel overlays in Dark mode (tin10.html, competition.html) */
+html[data-theme="dark"][data-page-origin="light"] body,
+html[data-theme="dark"][data-page-origin="light"] .hero-surface,
+html[data-theme="dark"][data-page-origin="light"] .hero-bg,
+html[data-theme="dark"] .hero-panel {
+  background-color: #0b1210 !important;
+  background-image: none !important;
+}
+
+html[data-theme="dark"] .nav-btn.active {
+  background-color: rgba(16, 185, 129, 0.18) !important;
+  color: #6ee7b7 !important;
+}
+
+/* Override dynamic JS inline pastel headers & buttons in tin10.html Dark Mode */
+html[data-theme="dark"] #tab-home button[style*="background:"],
+html[data-theme="dark"] #tab-home button[style*="background-color:"],
+html[data-theme="dark"] .soft-card > div[style*="background:"],
+html[data-theme="dark"] .soft-card > div[style*="background-color:"] {
+  background: #172621 !important;
+  color: #6ee7b7 !important;
+  border-color: #263a33 !important;
+}
+
+/* Brighten dark-mode outline buttons inside roadmap cards */
+html[data-theme="dark"] .card-soft a[class*="border-"][class*="text-"] {
+  color: #a7f3d0 !important;
+  border-color: rgba(52, 211, 153, 0.4) !important;
+}
+
+/* Keep card-soft / soft-card elevated slightly above #0b1210 canvas */
+html[data-theme="dark"] .card-soft,
+html[data-theme="dark"] .soft-card,
+html[data-theme="dark"] .glass-card,
+html[data-theme="dark"] .glass-panel {
+  background-color: #131f1b !important;
+  border-color: #263a33 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28) !important;
+}
+
+/* Restore crisp bright readability on gradient headings in Dark Mode */
+html[data-theme="dark"] .bg-clip-text.text-transparent,
+html[data-theme="dark"] [class*="bg-gradient-to-"].text-transparent {
+  -webkit-text-fill-color: transparent;
+}
+
+html[data-theme="dark"] .text-secondary {
+  color: #c2cfc9 !important;
+}
+
+/* Keep bright accent buttons (cyan/amber/yellow) crisp high-contrast */
+html[data-theme="dark"] .bg-cyan-500 {
+  background-color: #22d3ee !important;
+  color: #020617 !important;
+}
+html[data-theme="dark"] .bg-amber-400,
+html[data-theme="dark"] .bg-amber-500,
+html[data-theme="dark"] .bg-yellow-400 {
+  color: #0f172a !important;
+}
+
+html[data-theme="dark"] [class*="bg-gray-100"],
+html[data-theme="dark"] [class*="bg-slate-100"],
+html[data-theme="dark"] [class*="bg-zinc-100"],
+html[data-theme="dark"] [class*="bg-neutral-100"],
+html[data-theme="dark"] [class*="bg-stone-100"],
+html[data-theme="dark"] [class*="bg-gray-200"],
+html[data-theme="dark"] [class*="bg-slate-200"] {
+  background-color: #182521 !important;
   border-color: #253831 !important;
 }
 
-html[data-theme="dark"][data-page-origin="light"] .text-gray-900,
-html[data-theme="dark"][data-page-origin="light"] .text-slate-900,
-html[data-theme="dark"][data-page-origin="light"] .text-gray-800,
-html[data-theme="dark"][data-page-origin="light"] .text-slate-800,
-html[data-theme="dark"][data-page-origin="light"] h1,
-html[data-theme="dark"][data-page-origin="light"] h2,
-html[data-theme="dark"][data-page-origin="light"] h3,
-html[data-theme="dark"][data-page-origin="light"] h4 {
-  color: #f1f5f3 !important;
-}
-
-html[data-theme="dark"][data-page-origin="light"] .text-gray-700,
-html[data-theme="dark"][data-page-origin="light"] .text-slate-700,
-html[data-theme="dark"][data-page-origin="light"] .text-gray-600,
-html[data-theme="dark"][data-page-origin="light"] .text-slate-600,
-html[data-theme="dark"][data-page-origin="light"] .text-gray-500,
-html[data-theme="dark"][data-page-origin="light"] .text-slate-500,
-html[data-theme="dark"][data-page-origin="light"] p,
-html[data-theme="dark"][data-page-origin="light"] li {
-  color: #c2cfc9;
-}
-
-html[data-theme="dark"][data-page-origin="light"] .text-emerald-700,
-html[data-theme="dark"][data-page-origin="light"] .text-emerald-800,
-html[data-theme="dark"][data-page-origin="light"] .text-green-700,
-html[data-theme="dark"][data-page-origin="light"] .text-primary-600,
-html[data-theme="dark"][data-page-origin="light"] .text-primary-700 {
-  color: #34d399 !important;
-}
-
-html[data-theme="dark"][data-page-origin="light"] .border-gray-100,
-html[data-theme="dark"][data-page-origin="light"] .border-gray-200,
-html[data-theme="dark"][data-page-origin="light"] .border-slate-200,
-html[data-theme="dark"][data-page-origin="light"] .border-emerald-200 {
+/* Keep sticky headers & nav crisp dark */
+html[data-theme="dark"][data-page-origin="light"] header,
+html[data-theme="dark"][data-page-origin="light"] nav {
+  background-color: rgba(13, 21, 18, 0.96) !important;
   border-color: #20312b !important;
 }
 
-html[data-theme="dark"][data-page-origin="light"] input,
-html[data-theme="dark"][data-page-origin="light"] select,
-html[data-theme="dark"][data-page-origin="light"] textarea {
+/* Semantic pastel tinted sections & badges (-50 / -100 / -200) -> rich dark tints */
+html[data-theme="dark"] [class*="bg-primary-50"],
+html[data-theme="dark"] [class*="bg-emerald-50"],
+html[data-theme="dark"] [class*="bg-green-50"],
+html[data-theme="dark"] [class*="bg-teal-50"],
+html[data-theme="dark"] [class*="bg-primary-100"],
+html[data-theme="dark"] [class*="bg-emerald-100"],
+html[data-theme="dark"] [class*="bg-green-100"],
+html[data-theme="dark"] [class*="bg-teal-100"],
+html[data-theme="dark"] [class*="bg-primary-200"],
+html[data-theme="dark"] [class*="bg-emerald-200"] {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(16, 185, 129, 0.28) !important;
+}
+
+html[data-theme="dark"] [class*="bg-secondary-50"],
+html[data-theme="dark"] [class*="bg-blue-50"],
+html[data-theme="dark"] [class*="bg-sky-50"],
+html[data-theme="dark"] [class*="bg-cyan-50"],
+html[data-theme="dark"] [class*="bg-indigo-50"],
+html[data-theme="dark"] [class*="bg-secondary-100"],
+html[data-theme="dark"] [class*="bg-blue-100"],
+html[data-theme="dark"] [class*="bg-sky-100"],
+html[data-theme="dark"] [class*="bg-cyan-100"],
+html[data-theme="dark"] [class*="bg-indigo-100"],
+html[data-theme="dark"] [class*="bg-secondary-200"] {
+  background-color: rgba(59, 130, 246, 0.14) !important;
+  border-color: rgba(59, 130, 246, 0.28) !important;
+}
+
+html[data-theme="dark"] [class*="bg-accent-50"],
+html[data-theme="dark"] [class*="bg-orange-50"],
+html[data-theme="dark"] [class*="bg-amber-50"],
+html[data-theme="dark"] [class*="bg-yellow-50"],
+html[data-theme="dark"] [class*="bg-accent-100"],
+html[data-theme="dark"] [class*="bg-orange-100"],
+html[data-theme="dark"] [class*="bg-amber-100"],
+html[data-theme="dark"] [class*="bg-yellow-100"] {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+  border-color: rgba(245, 158, 11, 0.28) !important;
+}
+
+html[data-theme="dark"] [class*="bg-rose-50"],
+html[data-theme="dark"] [class*="bg-red-50"],
+html[data-theme="dark"] [class*="bg-pink-50"],
+html[data-theme="dark"] [class*="bg-rose-100"],
+html[data-theme="dark"] [class*="bg-red-100"],
+html[data-theme="dark"] [class*="bg-pink-100"] {
+  background-color: rgba(244, 63, 94, 0.14) !important;
+  border-color: rgba(244, 63, 94, 0.28) !important;
+}
+
+html[data-theme="dark"] [class*="bg-purple-50"],
+html[data-theme="dark"] [class*="bg-violet-50"],
+html[data-theme="dark"] [class*="bg-purple-100"],
+html[data-theme="dark"] [class*="bg-violet-100"] {
+  background-color: rgba(168, 85, 247, 0.14) !important;
+  border-color: rgba(168, 85, 247, 0.28) !important;
+}
+
+/* Readable dark-mode typography */
+html[data-theme="dark"][data-page-origin="light"] h1,
+html[data-theme="dark"][data-page-origin="light"] h2,
+html[data-theme="dark"][data-page-origin="light"] h3,
+html[data-theme="dark"][data-page-origin="light"] h4,
+html[data-theme="dark"] .text-gray-900,
+html[data-theme="dark"] .text-slate-900,
+html[data-theme="dark"] .text-gray-800,
+html[data-theme="dark"] .text-slate-800 {
+  color: #f1f5f3 !important;
+}
+
+html[data-theme="dark"] .text-gray-700,
+html[data-theme="dark"] .text-slate-700,
+html[data-theme="dark"] .text-gray-600,
+html[data-theme="dark"] .text-slate-600,
+html[data-theme="dark"] .text-gray-500,
+html[data-theme="dark"] .text-slate-500 {
+  color: #c2cfc9 !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] p,
+html[data-theme="dark"][data-page-origin="light"] li,
+html[data-theme="dark"][data-page-origin="light"] label,
+html[data-theme="dark"][data-page-origin="light"] td,
+html[data-theme="dark"][data-page-origin="light"] th {
+  color: #c8d5cf;
+}
+
+/* Semantic accent text hues in Dark Mode */
+html[data-theme="dark"] .text-emerald-700,
+html[data-theme="dark"] .text-emerald-800,
+html[data-theme="dark"] .text-emerald-900,
+html[data-theme="dark"] .text-green-700,
+html[data-theme="dark"] .text-green-800,
+html[data-theme="dark"] .text-teal-700,
+html[data-theme="dark"] .text-primary-600,
+html[data-theme="dark"] .text-primary-700,
+html[data-theme="dark"] .text-primary-800 {
+  color: #34d399 !important;
+}
+
+html[data-theme="dark"] .text-blue-700,
+html[data-theme="dark"] .text-blue-800,
+html[data-theme="dark"] .text-sky-700,
+html[data-theme="dark"] .text-secondary-700 {
+  color: #60a5fa !important;
+}
+
+html[data-theme="dark"] .text-amber-700,
+html[data-theme="dark"] .text-amber-800,
+html[data-theme="dark"] .text-amber-900,
+html[data-theme="dark"] .text-orange-700,
+html[data-theme="dark"] .text-orange-800,
+html[data-theme="dark"] .text-accent-700,
+html[data-theme="dark"] .text-yellow-800 {
+  color: #fbbf24 !important;
+}
+
+html[data-theme="dark"] .text-rose-700,
+html[data-theme="dark"] .text-rose-800,
+html[data-theme="dark"] .text-red-700,
+html[data-theme="dark"] .text-red-800 {
+  color: #fb7185 !important;
+}
+
+html[data-theme="dark"] .text-purple-700,
+html[data-theme="dark"] .text-purple-800,
+html[data-theme="dark"] .text-indigo-700 {
+  color: #c084fc !important;
+}
+
+/* Dark-mode borders & form controls */
+html[data-theme="dark"] .border-gray-100,
+html[data-theme="dark"] .border-gray-200,
+html[data-theme="dark"] .border-gray-300,
+html[data-theme="dark"] .border-slate-100,
+html[data-theme="dark"] .border-slate-200,
+html[data-theme="dark"] .border-slate-300,
+html[data-theme="dark"] .border-emerald-200,
+html[data-theme="dark"] .border-green-200,
+html[data-theme="dark"] .border-blue-200,
+html[data-theme="dark"] .border-amber-200 {
+  border-color: #20312b !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
   background-color: #0d1613 !important;
   color: #f1f5f3 !important;
   border-color: #2c433b !important;
 }
 
+/* Keep solid brand / CTA buttons crisp with white text */
+html[data-theme="dark"] .bg-\[\#0068FF\],
+html[data-theme="dark"] .bg-\[\#047857\],
+html[data-theme="dark"] .bg-\[\#C2410C\],
+html[data-theme="dark"] .bg-primary-600,
+html[data-theme="dark"] .bg-accent-600 {
+  color: #ffffff !important;
+}
+
+/* Preserve readable white "Z" circle badge inside Zalo button */
+html[data-theme="dark"] .bg-\[\#0068FF\] .bg-white,
+html[data-theme="light"] .bg-\[\#0068FF\] .bg-white {
+  background-color: #ffffff !important;
+  color: #0068ff !important;
+}
+
 /* ==========================================================================
- * Unified LIGHT Mode (adapts legacy dark-origin pages like ESP32/Competition)
+ * COMPREHENSIVE LIGHT MODE (adapts legacy dark-origin pages cleanly)
  * ========================================================================== */
 html[data-theme="light"][data-page-origin="dark"] {
   color-scheme: light;
@@ -394,12 +603,31 @@ html[data-theme="light"][data-page-origin="dark"] .bg-iot-darker,
 html[data-theme="light"][data-page-origin="dark"] .bg-iot-dark,
 html[data-theme="light"][data-page-origin="dark"] .bg-iot-panel,
 html[data-theme="light"][data-page-origin="dark"] [class*="bg-slate-900/"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-slate-950/"],
 html[data-theme="light"][data-page-origin="dark"] [class*="bg-slate-800/"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-gray-900/"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-gray-950/"],
 html[data-theme="light"][data-page-origin="dark"] [class*="bg-iot-panel"],
 html[data-theme="light"][data-page-origin="dark"] [class*="bg-iot-dark"] {
   background-color: #ffffff !important;
   background-image: none !important;
   border-color: #d8e2dc !important;
+}
+
+/* Fix dark gradient CTA bands & light-on-light inline footer text in Light mode */
+html[data-theme="light"][data-page-origin="dark"] section[class*="bg-gradient-to-"]:not(.bg-clip-text),
+html[data-theme="light"][data-page-origin="dark"] div[class*="from-slate-9"],
+html[data-theme="light"][data-page-origin="dark"] div[class*="from-cyan-9"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-cyan-900/"] {
+  background-color: #f1f7f4 !important;
+  background-image: none !important;
+  border-color: #cbd5cf !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] [style*="color:#E2E8F0"],
+html[data-theme="light"][data-page-origin="dark"] [style*="color: #E2E8F0"],
+html[data-theme="light"][data-page-origin="dark"] [style*="color:#e2e8f0"] {
+  color: #334155 !important;
 }
 
 html[data-theme="light"][data-page-origin="dark"] .hero-bg,
@@ -445,7 +673,6 @@ html[data-theme="light"][data-page-origin="dark"] .bg-cyan-600,
 html[data-theme="light"][data-page-origin="dark"] .bg-blue-600 {
   color: #ffffff !important;
 }
-
 html[data-theme="light"][data-page-origin="dark"] .bg-\[\#0068FF\] *,
 html[data-theme="light"][data-page-origin="dark"] .bg-\[\#047857\] *,
 html[data-theme="light"][data-page-origin="dark"] .bg-primary-600 * {
