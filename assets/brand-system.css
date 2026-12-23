@@ -250,7 +250,7 @@ img, video, svg {
 
 .ltr-mobile-zalo {
   position: fixed;
-  right: 16px;
+  left: 16px;
   bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   z-index: 9980;
   width: 52px;

@@ -27,7 +27,7 @@
   var config = {
     knowledgeUrl: userConfig.knowledgeUrl || (currentScript && currentScript.getAttribute('data-knowledge-url')) || './knowledge.json',
     workerUrl: userConfig.workerUrl || (currentScript && currentScript.getAttribute('data-worker-url')) || '',
-    position: userConfig.position || (currentScript && currentScript.getAttribute('data-position')) || 'left',
+    position: userConfig.position || (currentScript && currentScript.getAttribute('data-position')) || 'right',
     offsetBottom: userConfig.offsetBottom || (currentScript && currentScript.getAttribute('data-offset-bottom')) || '',
     title: userConfig.title || 'Trợ lý Lập Trình Robot',
     subtitle: userConfig.subtitle || 'Hỏi đáp khóa học 7–18 tuổi, học phí & học thử',
