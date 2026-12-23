@@ -241,6 +241,7 @@
         },
         body: JSON.stringify({
           message: question,
+          lang: getLang(),
           history: state.history.slice(-6)
         })
       })
