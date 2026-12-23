@@ -1,10 +1,10 @@
 /**
- * Lập Trình Robot (laptrinhrobot.com) — Shared Theme (Light/Dark) & Language (VI/EN) Controller
- * - Persists user choice across ALL pages via localStorage (`ltr_theme`, `ltr_lang`)
- * - Defaults to Light mode for unified brand consistency across every page
- * - Renders a compact floating Sun/Moon + Globe VI/EN pill stacked cleanly above the bottom-left chatbot FAB
- * - Zero collision with headers, right-side Zalo pill, or open chat panel
- * - Emits `ltr:themechange` and `ltr:langchange` custom events so the Chatbot widget updates live
+ * Lập Trình Robot (laptrinhrobot.com) — Shared Theme (Light/Dark) & FULL-PAGE Language (VI/EN) Controller
+ * - Persists user choice across ALL 43 pages via localStorage (`ltr_theme`, `ltr_lang`)
+ * - Defaults to Light mode & Vietnamese
+ * - FULL-PAGE English translation via invisible Google Translate engine wired to the Globe VI/EN icon
+ *   (default Google banner/toolbar completely hidden; code blocks & Chatbot use native handling)
+ * - Emits `ltr:themechange` and `ltr:langchange` events so the Chatbot updates live
  */
 (function () {
   'use strict';
@@ -34,7 +34,6 @@
     lang: getSavedLang()
   };
 
-  // Detect originally dark-themed subpages reliably via class OR computed background luminance
   function isLegacyDarkPage() {
     var body = document.body;
     if (!body) return false;
@@ -56,7 +55,6 @@
     return false;
   }
 
-  // Remember detected page origin once on DOM ready so toggling themes doesn't flip origin
   var detectedOrigin = null;
 
   function applyTheme(theme, broadcast) {
@@ -83,104 +81,138 @@
     }
   }
 
-  // Exact-match UI translation dictionary (preserves factual content, numbers, prices & links)
-  var VI_TO_EN = [
-    ['Trang Chủ', 'Home'],
-    ['Trang chủ', 'Home'],
-    ['Liên Hệ', 'Contact'],
-    ['Liên hệ', 'Contact'],
-    ['Liên Hệ & Học Phí', 'Contact & Tuition'],
-    ['Đăng Ký Học Thử', 'Book Free Trial'],
-    ['Đăng ký học thử', 'Book Free Trial'],
-    ['Đăng Ký Kiểm Tra Năng Lực Miễn Phí', 'Book Free Aptitude Check'],
-    ['Lịch Âm', 'Lunar Calendar'],
-    ['Lịch Âm & Tết', 'Lunar Calendar & Tet'],
-    ['Chính sách bảo mật', 'Privacy Policy'],
-    ['Điều khoản dịch vụ', 'Terms of Service'],
-    ['Nhắn Zalo: 0915.514.419', 'Zalo: 0915.514.419'],
-    ['Nhắn Zalo 0915.514.419', '0915.514.419'],
-    ['Trung Tâm Đào Tạo Lập Trình & Robotics Cho Trẻ 7–18 Tuổi Tại TP.HCM', 'Coding & Robotics Center for Kids & Teens (Ages 7–18) in HCMC'],
-    ['Học Chung (3–8 HS)', 'Group Class (3–8 Students)'],
-    ['Dạy Kèm 1:1 Tại Khoá Học', '1:1 Coaching at Center'],
-    ['Dạy Kèm 1:1 Tại Trung Tâm', '1:1 Coaching at Center'],
-    ['Dạy Kèm 1:1 Tận Nhà', '1:1 Home Tutoring'],
-    ['ĐĂNG KÝ HỌC NGAY', 'ENROLL NOW'],
-    ['Đăng Ký Ngay', 'Enroll Now'],
-    ['LỰA CHỌN PHỔ BIẾN', 'MOST POPULAR'],
-    ['Xem chi tiết', 'Learn More'],
-    ['Xem Chi Tiết', 'Learn More'],
-    ['Gửi Thông Tin', 'Submit'],
-    ['Học phí', 'Tuition'],
-    ['Lộ trình', 'Roadmap'],
-    ['Giáo trình', 'Curriculum']
-  ];
-
-  // Store original Vietnamese text once so toggling EN -> VI restores 100% verbatim
-  var originalTextNodes = [];
-  var captured = false;
-
-  function captureTextNodes() {
-    if (captured || !document.body) return;
-    captured = true;
-    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-      acceptNode: function (node) {
-        if (!node.parentElement) return NodeFilter.FILTER_REJECT;
-        var tag = node.parentElement.tagName;
-        if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'TEXTAREA' || tag === 'CODE' || tag === 'PRE') {
-          return NodeFilter.FILTER_REJECT;
-        }
-        if (node.parentElement.closest && (node.parentElement.closest('.ltr-bot-root') || node.parentElement.closest('.ltr-controls'))) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        var trimmed = node.nodeValue.trim();
-        if (!trimmed) return NodeFilter.FILTER_REJECT;
-        for (var i = 0; i < VI_TO_EN.length; i++) {
-          if (trimmed === VI_TO_EN[i][0]) return NodeFilter.FILTER_ACCEPT;
-        }
-        return NodeFilter.FILTER_REJECT;
+  // ---- Google Translate full-page engine (invisible UI) ----
+  function setGoogTransCookie(val) {
+    var host = window.location.hostname;
+    if (val) {
+      document.cookie = 'googtrans=' + val + '; path=/; SameSite=Lax';
+      if (host && host.indexOf('.') !== -1 && host !== '127.0.0.1') {
+        document.cookie = 'googtrans=' + val + '; path=/; domain=.' + host + '; SameSite=Lax';
       }
-    });
-    var n;
-    while ((n = walker.nextNode())) {
-      originalTextNodes.push({ node: n, vi: n.nodeValue });
+    } else {
+      document.cookie = 'googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax';
+      if (host && host.indexOf('.') !== -1 && host !== '127.0.0.1') {
+        document.cookie = 'googtrans=; path=/; domain=.' + host + '; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax';
+      }
+    }
+  }
+
+  var gtLoaded = false;
+  var gtLoading = false;
+
+  function loadGoogleTranslate(onReady) {
+    if (gtLoaded) {
+      if (onReady) onReady();
+      return;
+    }
+    if (gtLoading) {
+      if (onReady) {
+        var waitTimer = window.setInterval(function () {
+          if (gtLoaded) {
+            window.clearInterval(waitTimer);
+            onReady();
+          }
+        }, 120);
+      }
+      return;
+    }
+    gtLoading = true;
+
+    if (!document.getElementById('ltr-google-translate')) {
+      var div = document.createElement('div');
+      div.id = 'ltr-google-translate';
+      div.style.display = 'none';
+      document.body.appendChild(div);
+    }
+
+    window.ltrGoogleTranslateInit = function () {
+      try {
+        new window.google.translate.TranslateElement({
+          pageLanguage: 'vi',
+          includedLanguages: 'en,vi',
+          autoDisplay: false
+        }, 'ltr-google-translate');
+      } catch (_) {}
+
+      // Wait briefly until the hidden <select.goog-te-combo> mounts
+      var attempts = 0;
+      var poll = window.setInterval(function () {
+        attempts++;
+        var sel = document.querySelector('select.goog-te-combo');
+        if (sel || attempts > 30) {
+          window.clearInterval(poll);
+          gtLoaded = true;
+          if (onReady) onReady();
+        }
+      }, 100);
+    };
+
+    var s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=ltrGoogleTranslateInit';
+    s.async = true;
+    document.head.appendChild(s);
+  }
+
+  function triggerGoogleTranslate(targetLang) {
+    var sel = document.querySelector('select.goog-te-combo');
+    if (sel) {
+      sel.value = targetLang;
+      sel.dispatchEvent(new Event('change'));
+    }
+  }
+
+  function protectNoTranslateElements() {
+    var skip = document.querySelectorAll('.ltr-controls, .ltr-bot-root, code, pre, kbd, samp');
+    for (var i = 0; i < skip.length; i++) {
+      skip[i].classList.add('notranslate');
+      skip[i].setAttribute('translate', 'no');
     }
   }
 
   function applyLang(lang, broadcast) {
-    state.lang = lang === 'en' ? 'en' : 'vi';
-    root.setAttribute('lang', state.lang);
-    root.setAttribute('data-lang', state.lang);
-
-    if (document.body) {
-      captureTextNodes();
-      for (var i = 0; i < originalTextNodes.length; i++) {
-        var entry = originalTextNodes[i];
-        if (state.lang === 'en') {
-          var trimmed = entry.vi.trim();
-          for (var j = 0; j < VI_TO_EN.length; j++) {
-            if (trimmed === VI_TO_EN[j][0]) {
-              entry.node.nodeValue = entry.vi.replace(trimmed, VI_TO_EN[j][1]);
-              break;
-            }
-          }
-        } else {
-          entry.node.nodeValue = entry.vi;
-        }
-      }
-    }
+    var nextLang = lang === 'en' ? 'en' : 'vi';
+    var prevLang = state.lang;
+    state.lang = nextLang;
+    root.setAttribute('lang', nextLang);
+    root.setAttribute('data-lang', nextLang);
 
     try {
-      window.localStorage.setItem(LANG_KEY, state.lang);
+      window.localStorage.setItem(LANG_KEY, nextLang);
     } catch (_) {}
 
     updateControlLabels();
     if (broadcast) {
-      window.dispatchEvent(new CustomEvent('ltr:langchange', { detail: { lang: state.lang } }));
+      window.dispatchEvent(new CustomEvent('ltr:langchange', { detail: { lang: nextLang } }));
+    }
+
+    if (document.body) {
+      protectNoTranslateElements();
+      if (nextLang === 'en') {
+        setGoogTransCookie('/vi/en');
+        loadGoogleTranslate(function () {
+          triggerGoogleTranslate('en');
+          // Retry once more in case dynamic content finished rendering
+          window.setTimeout(function () {
+            if (state.lang === 'en') triggerGoogleTranslate('en');
+          }, 450);
+        });
+      } else {
+        setGoogTransCookie('');
+        // If Google Translate already mutated the DOM on this page, cleanly restore verbatim Vietnamese
+        if (broadcast && prevLang === 'en' && (document.querySelector('font[style]') || root.classList.contains('translated-ltr'))) {
+          window.location.reload();
+        }
+      }
     }
   }
 
-  // Apply immediately in <head> / earliest execution to prevent flash
+  // Apply theme & cookie immediately before paint
   applyTheme(state.theme, false);
+  if (state.lang === 'en') {
+    setGoogTransCookie('/vi/en');
+  } else {
+    setGoogTransCookie('');
+  }
 
   var ICONS = {
     sun: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -222,11 +254,11 @@
 
     controlsEl = document.createElement('div');
     controlsEl.id = 'ltr-controls';
-    controlsEl.className = 'ltr-controls';
+    controlsEl.className = 'ltr-controls notranslate';
+    controlsEl.setAttribute('translate', 'no');
     controlsEl.setAttribute('role', 'toolbar');
     controlsEl.setAttribute('aria-label', 'Giao diện và ngôn ngữ');
 
-    // Detect if chatbot is present so controls sit neatly above it
     var hasBot = !!document.querySelector('script[src*="chatbot-widget.js"]') || !!document.querySelector('.ltr-bot-root');
     if (hasBot) {
       controlsEl.classList.add('ltr-controls--with-bot');
@@ -259,7 +291,6 @@
     applyLang(state.lang, false);
   }
 
-  // Hide floating control pill whenever chatbot panel opens (zero overlap)
   window.addEventListener('ltr:chatopen', function (e) {
     if (controlsEl) {
       controlsEl.style.opacity = (e.detail && e.detail.open) ? '0' : '';
@@ -267,7 +298,6 @@
     }
   });
 
-  // Expose tiny public API for chatbot / pages
   window.LTR_BRAND = {
     getTheme: function () { return state.theme; },
     getLang: function () { return state.lang; },
