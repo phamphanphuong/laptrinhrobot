@@ -51,14 +51,20 @@ body {
   font-family: var(--ltr-font-sans);
 }
 
-h1, h2, h3, h4,
+h1,
+h2,
+h3,
+h4,
 .font-heading,
 .font-display {
   font-family: var(--ltr-font-heading) !important;
   text-wrap: balance;
 }
 
-code, pre, kbd, samp,
+code,
+pre,
+kbd,
+samp,
 .font-mono {
   font-family: var(--ltr-font-mono) !important;
 }
@@ -150,7 +156,9 @@ header a[href="#top"] {
 }
 
 /* Prevent accidental horizontal overflow from code blocks / wide tables */
-img, video, svg {
+img,
+video,
+svg {
   max-width: 100%;
 }
 
@@ -159,9 +167,294 @@ img, video, svg {
   html {
     scroll-behavior: auto !important;
   }
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ==========================================================================
+ * Floating Theme (Light/Dark) & Language (VI/EN) Control Pill
+ * ========================================================================== */
+.ltr-controls {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 9985;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--ltr-border);
+  box-shadow: 0 8px 20px -8px rgba(15, 23, 42, 0.2), 0 2px 6px -2px rgba(15, 23, 42, 0.06);
+  transition: opacity 180ms var(--ltr-ease), background-color 180ms var(--ltr-ease), border-color 180ms var(--ltr-ease);
+}
+
+.ltr-controls--with-bot {
+  bottom: 88px;
+}
+
+.ltr-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--ltr-ink);
+  font-family: var(--ltr-font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.ltr-ctrl-btn:hover {
+  background: var(--ltr-primary-soft);
+  color: var(--ltr-primary);
+}
+
+.ltr-ctrl-btn:focus-visible {
+  outline: 2px solid var(--ltr-primary);
+  outline-offset: 2px;
+}
+
+.ltr-ctrl-divider {
+  width: 1px;
+  height: 18px;
+  background: var(--ltr-border);
+}
+
+.ltr-ctrl-code {
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .ltr-controls {
+    left: 12px;
+    bottom: 76px;
+  }
+
+  .ltr-controls--with-bot {
+    bottom: 82px;
+  }
+}
+
+/* ==========================================================================
+ * Unified DARK Mode (applies cleanly to light-origin pages)
+ * ========================================================================== */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ltr-surface: #111b18;
+  --ltr-canvas: #0b1210;
+  --ltr-ink: #e5ece8;
+  --ltr-ink-secondary: #c2cfc9;
+  --ltr-ink-muted: #98aba2;
+  --ltr-border: #20312b;
+  --ltr-primary-soft: rgba(16, 185, 129, 0.14);
+  --ltr-primary-border: rgba(16, 185, 129, 0.35);
+}
+
+html[data-theme="dark"] ::selection {
+  background-color: rgba(16, 185, 129, 0.35);
+  color: #ecfdf5;
+}
+
+html[data-theme="dark"] .ltr-controls {
+  background: rgba(17, 27, 24, 0.92);
+  border-color: #263a33;
+}
+
+html[data-theme="dark"] .ltr-ctrl-btn {
+  color: #e5ece8;
+}
+
+html[data-theme="dark"] .ltr-ctrl-btn:hover {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+}
+
+html[data-theme="dark"] .ltr-ctrl-divider {
+  background: #263a33;
+}
+
+/* Adapt light-origin pages when Dark mode is selected */
+html[data-theme="dark"][data-page-origin="light"] body {
+  background-color: #0b1210 !important;
+  color: #e5ece8 !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] header,
+html[data-theme="dark"][data-page-origin="light"] nav,
+html[data-theme="dark"][data-page-origin="light"] .bg-white,
+html[data-theme="dark"][data-page-origin="light"] .mobile-sticky-bottom {
+  background-color: #111b18 !important;
+  border-color: #20312b !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .bg-gray-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-slate-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-emerald-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-green-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-primary-50,
+html[data-theme="dark"][data-page-origin="light"] [class*="bg-gradient-to-"] {
+  background-color: #101b17 !important;
+  background-image: none !important;
+  border-color: #20312b !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .bg-gray-100,
+html[data-theme="dark"][data-page-origin="light"] .bg-slate-100,
+html[data-theme="dark"][data-page-origin="light"] .bg-orange-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-blue-50,
+html[data-theme="dark"][data-page-origin="light"] .bg-amber-50 {
+  background-color: #172621 !important;
+  border-color: #253831 !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .text-gray-900,
+html[data-theme="dark"][data-page-origin="light"] .text-slate-900,
+html[data-theme="dark"][data-page-origin="light"] .text-gray-800,
+html[data-theme="dark"][data-page-origin="light"] .text-slate-800,
+html[data-theme="dark"][data-page-origin="light"] h1,
+html[data-theme="dark"][data-page-origin="light"] h2,
+html[data-theme="dark"][data-page-origin="light"] h3,
+html[data-theme="dark"][data-page-origin="light"] h4 {
+  color: #f1f5f3 !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .text-gray-700,
+html[data-theme="dark"][data-page-origin="light"] .text-slate-700,
+html[data-theme="dark"][data-page-origin="light"] .text-gray-600,
+html[data-theme="dark"][data-page-origin="light"] .text-slate-600,
+html[data-theme="dark"][data-page-origin="light"] .text-gray-500,
+html[data-theme="dark"][data-page-origin="light"] .text-slate-500,
+html[data-theme="dark"][data-page-origin="light"] p,
+html[data-theme="dark"][data-page-origin="light"] li {
+  color: #c2cfc9;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .text-emerald-700,
+html[data-theme="dark"][data-page-origin="light"] .text-emerald-800,
+html[data-theme="dark"][data-page-origin="light"] .text-green-700,
+html[data-theme="dark"][data-page-origin="light"] .text-primary-600,
+html[data-theme="dark"][data-page-origin="light"] .text-primary-700 {
+  color: #34d399 !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] .border-gray-100,
+html[data-theme="dark"][data-page-origin="light"] .border-gray-200,
+html[data-theme="dark"][data-page-origin="light"] .border-slate-200,
+html[data-theme="dark"][data-page-origin="light"] .border-emerald-200 {
+  border-color: #20312b !important;
+}
+
+html[data-theme="dark"][data-page-origin="light"] input,
+html[data-theme="dark"][data-page-origin="light"] select,
+html[data-theme="dark"][data-page-origin="light"] textarea {
+  background-color: #0d1613 !important;
+  color: #f1f5f3 !important;
+  border-color: #2c433b !important;
+}
+
+/* ==========================================================================
+ * Unified LIGHT Mode (adapts legacy dark-origin pages like ESP32/Competition)
+ * ========================================================================== */
+html[data-theme="light"][data-page-origin="dark"] {
+  color-scheme: light;
+}
+
+html[data-theme="light"][data-page-origin="dark"] body {
+  background-color: #f8faf9 !important;
+  background-image: none !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] header,
+html[data-theme="light"][data-page-origin="dark"] nav,
+html[data-theme="light"][data-page-origin="dark"] footer,
+html[data-theme="light"][data-page-origin="dark"] .bg-slate-900,
+html[data-theme="light"][data-page-origin="dark"] .bg-slate-950,
+html[data-theme="light"][data-page-origin="dark"] .bg-gray-900,
+html[data-theme="light"][data-page-origin="dark"] .bg-gray-950,
+html[data-theme="light"][data-page-origin="dark"] .bg-slate-800,
+html[data-theme="light"][data-page-origin="dark"] .bg-iot-darker,
+html[data-theme="light"][data-page-origin="dark"] .bg-iot-dark,
+html[data-theme="light"][data-page-origin="dark"] .bg-iot-panel,
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-slate-900/"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-slate-800/"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-iot-panel"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-iot-dark"] {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  border-color: #d8e2dc !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .hero-bg,
+html[data-theme="light"][data-page-origin="dark"] .hero-grid,
+html[data-theme="light"][data-page-origin="dark"] [class*="grid-bg"],
+html[data-theme="light"][data-page-origin="dark"] [class*="bg-grid"] {
+  background-color: #f4f8f6 !important;
+  background-image: none !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .bg-\[\#0068FF\] {
+  background-color: #0068ff !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .text-white,
+html[data-theme="light"][data-page-origin="dark"] .text-slate-100,
+html[data-theme="light"][data-page-origin="dark"] .text-slate-200,
+html[data-theme="light"][data-page-origin="dark"] .text-gray-100 {
+  color: #0f172a !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .text-slate-300,
+html[data-theme="light"][data-page-origin="dark"] .text-slate-400,
+html[data-theme="light"][data-page-origin="dark"] .text-gray-300,
+html[data-theme="light"][data-page-origin="dark"] .text-gray-400 {
+  color: #475569 !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .border-slate-700,
+html[data-theme="light"][data-page-origin="dark"] .border-slate-800,
+html[data-theme="light"][data-page-origin="dark"] .border-gray-700,
+html[data-theme="light"][data-page-origin="dark"] .border-gray-800 {
+  border-color: #dce4df !important;
+}
+
+/* Keep white text on solid brand / CTA buttons in Light mode */
+html[data-theme="light"][data-page-origin="dark"] .bg-\[\#0068FF\],
+html[data-theme="light"][data-page-origin="dark"] .bg-\[\#047857\],
+html[data-theme="light"][data-page-origin="dark"] .bg-primary-600,
+html[data-theme="light"][data-page-origin="dark"] .bg-accent-600,
+html[data-theme="light"][data-page-origin="dark"] .bg-cyan-600,
+html[data-theme="light"][data-page-origin="dark"] .bg-blue-600 {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"][data-page-origin="dark"] .bg-\[\#0068FF\] *,
+html[data-theme="light"][data-page-origin="dark"] .bg-\[\#047857\] *,
+html[data-theme="light"][data-page-origin="dark"] .bg-primary-600 * {
+  color: #ffffff !important;
+}
+
+/* Preserve code block readability inside light-mode curriculum portals */
+html[data-theme="light"][data-page-origin="dark"] pre,
+html[data-theme="light"][data-page-origin="dark"] pre code {
+  background-color: #0f172a !important;
+  color: #e2e8f0 !important;
 }

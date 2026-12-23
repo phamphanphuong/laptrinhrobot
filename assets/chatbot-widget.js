@@ -355,15 +355,95 @@
     bindEvents();
   }
 
+  function getLang() {
+    if (window.LTR_BRAND && typeof window.LTR_BRAND.getLang === 'function') {
+      return window.LTR_BRAND.getLang();
+    }
+    try {
+      return window.localStorage.getItem('ltr_lang') === 'en' ? 'en' : 'vi';
+    } catch (_) {
+      return 'vi';
+    }
+  }
+
+  var UI_COPY = {
+    vi: {
+      title: userConfig.title || 'Trợ lý Lập Trình Robot',
+      subtitle: userConfig.subtitle || 'Hỏi đáp khóa học 7–18 tuổi, học phí & học thử',
+      hintText: userConfig.hintText || 'Hỏi AI về khóa học & học phí',
+      placeholder: userConfig.placeholder || 'Hỏi về độ tuổi, Scratch, Python, học phí...',
+      welcomeText: userConfig.welcomeText || 'Xin chào! Tôi hỗ trợ tư vấn lộ trình **Lập trình & Robotics** (7–18 tuổi), **bảng học phí**, lịch học thử miễn phí và thông tin liên hệ tại Quận 12. Bạn muốn tìm hiểu phần nào?',
+      sourcesLabel: 'Nguồn:',
+      typingLabel: 'Đang trả lời',
+      closeLabel: 'Đóng cửa sổ chat',
+      sendLabel: 'Gửi câu hỏi',
+      dismissLabel: 'Ẩn gợi ý',
+      openFab: 'Mở Trợ lý Lập Trình Robot',
+      closeFab: 'Đóng Trợ lý Lập Trình Robot',
+      quickReplies: [
+        { label: 'Lộ trình theo độ tuổi', question: 'Bé từ 7 đến 18 tuổi sẽ học những khóa lập trình và robotics nào tại Lập Trình Robot?' },
+        { label: 'Học phí & hình thức học', question: 'Học phí lớp nhóm và dạy kèm 1:1 tại Lập Trình Robot là bao nhiêu?' },
+        { label: 'Đăng ký học thử miễn phí', question: 'Làm sao để đăng ký học thử và kiểm tra năng lực miễn phí cho con?' }
+      ]
+    },
+    en: {
+      title: 'Lap Trình Robot Assistant',
+      subtitle: 'Courses (ages 7–18), tuition & free trial',
+      hintText: 'Ask AI about courses & tuition',
+      placeholder: 'Ask about ages, Scratch, Python, tuition...',
+      welcomeText: 'Hello! I help parents and students explore our **Coding & Robotics** roadmap (ages 7–18), **tuition tiers**, free trial sessions, and District 12 center info. How can I help today?',
+      sourcesLabel: 'Sources:',
+      typingLabel: 'Typing',
+      closeLabel: 'Close chat window',
+      sendLabel: 'Send question',
+      dismissLabel: 'Dismiss hint',
+      openFab: 'Open Lap Trình Robot Assistant',
+      closeFab: 'Close Lap Trình Robot Assistant',
+      quickReplies: [
+        { label: 'Roadmap by age', question: 'Please reply in English: What coding and robotics courses are offered for kids aged 7 to 18 at Lap Trinh Robot?' },
+        { label: 'Tuition & formats', question: 'Please reply in English: What are the tuition fees for group classes and 1:1 coaching?' },
+        { label: 'Book a free trial', question: 'Please reply in English: How can I book a free trial class and aptitude check?' }
+      ]
+    }
+  };
+
+  function t() {
+    return UI_COPY[getLang()] || UI_COPY.vi;
+  }
+
+  function applyWidgetLang() {
+    if (!root) return;
+    var c = t();
+    var titleEl = root.querySelector('#ltr-bot-title');
+    var subEl = root.querySelector('.ltr-bot-subtitle');
+    var hintOpenEl = root.querySelector('#ltr-bot-hint-open');
+    var hintCloseEl = root.querySelector('#ltr-bot-hint-close');
+    var closeEl = root.querySelector('#ltr-bot-close');
+    var welcomeBubble = root.querySelector('.ltr-bot-msg--bot .ltr-bot-bubble');
+    if (titleEl) titleEl.textContent = c.title;
+    if (subEl) subEl.textContent = c.subtitle;
+    if (hintOpenEl) hintOpenEl.textContent = c.hintText;
+    if (hintCloseEl) hintCloseEl.setAttribute('aria-label', c.dismissLabel);
+    if (closeEl) closeEl.setAttribute('aria-label', c.closeLabel);
+    if (inputEl) {
+      inputEl.placeholder = c.placeholder;
+      inputEl.setAttribute('aria-label', c.placeholder);
+    }
+    if (sendBtn) sendBtn.setAttribute('aria-label', c.sendLabel);
+    if (fab) fab.setAttribute('aria-label', state.isOpen ? c.closeFab : c.openFab);
+    if (welcomeBubble && state.history.length === 0) {
+      welcomeBubble.innerHTML = renderRichText(c.welcomeText) + '<div class="ltr-bot-chips" id="ltr-bot-welcome-chips"></div>';
+      welcomeChipsEl = root.querySelector('#ltr-bot-welcome-chips');
+    }
+    renderQuickReplies();
+  }
+
   function renderQuickReplies() {
     if (!welcomeChipsEl) return;
-    var items = (state.knowledge && Array.isArray(state.knowledge.quickReplies) && state.knowledge.quickReplies.length > 0)
+    var lang = getLang();
+    var items = (lang === 'vi' && state.knowledge && Array.isArray(state.knowledge.quickReplies) && state.knowledge.quickReplies.length > 0)
       ? state.knowledge.quickReplies
-      : [
-          { label: 'Lộ trình theo độ tuổi', question: 'Bé từ 7 đến 18 tuổi sẽ học những khóa lập trình và robotics nào tại Lập Trình Robot?' },
-          { label: 'Học phí & hình thức học', question: 'Học phí lớp nhóm và dạy kèm 1:1 tại Lập Trình Robot là bao nhiêu?' },
-          { label: 'Đăng ký học thử miễn phí', question: 'Làm sao để đăng ký học thử và kiểm tra năng lực miễn phí cho con?' }
-        ];
+      : UI_COPY[lang].quickReplies;
 
     welcomeChipsEl.innerHTML = '';
     items.forEach(function (item) {
@@ -387,7 +467,8 @@
     panel.hidden = false;
     panel.classList.add('is-opening');
     fab.setAttribute('aria-expanded', 'true');
-    fab.setAttribute('aria-label', 'Đóng Trợ lý Lập Trình Robot');
+    fab.setAttribute('aria-label', t().closeFab);
+    window.dispatchEvent(new CustomEvent('ltr:chatopen', { detail: { open: true } }));
 
     window.requestAnimationFrame(function () {
       panel.classList.remove('is-opening');
@@ -402,7 +483,8 @@
     state.isOpen = false;
     panel.hidden = true;
     fab.setAttribute('aria-expanded', 'false');
-    fab.setAttribute('aria-label', 'Mở Trợ lý Lập Trình Robot');
+    fab.setAttribute('aria-label', t().openFab);
+    window.dispatchEvent(new CustomEvent('ltr:chatopen', { detail: { open: false } }));
     fab.focus();
   }
 
@@ -441,7 +523,7 @@
       sourcesEl.className = 'ltr-bot-sources';
       var label = document.createElement('span');
       label.className = 'ltr-bot-sources-label';
-      label.textContent = 'Nguồn:';
+      label.textContent = t().sourcesLabel;
       sourcesEl.appendChild(label);
 
       result.sources.forEach(function (src, idx) {
@@ -521,10 +603,13 @@
         closePanel();
       }
     });
+
+    window.addEventListener('ltr:langchange', applyWidgetLang);
   }
 
   function init() {
     buildWidget();
+    applyWidgetLang();
     loadKnowledge();
   }
 
