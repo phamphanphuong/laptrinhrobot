@@ -248,6 +248,35 @@ img, video, svg {
   }
 }
 
+.ltr-mobile-zalo {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 9980;
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: #0068ff;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -4px rgba(0, 104, 255, 0.45), 0 3px 8px -2px rgba(15, 23, 42, 0.2);
+  text-decoration: none;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.ltr-mobile-zalo:active {
+  transform: scale(0.95);
+  background-color: #0055d4;
+}
+
+@media (min-width: 768px) {
+  .ltr-mobile-zalo {
+    display: none !important;
+  }
+}
+
 /* ==========================================================================
  * COMPREHENSIVE DARK MODE (covers ALL light surfaces, opacity variants & pastels)
  * ========================================================================== */
