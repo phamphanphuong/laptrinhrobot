@@ -110,15 +110,27 @@ a,
   background-clip: content-box;
 }
 
-/* WCAG AA Contrast Upgrade for Legacy Green-600/500 Utility Classes */
+/* WCAG AA Contrast Upgrade for Legacy Green & Orange Utility Classes */
 .bg-primary-600,
-.bg-green-600 {
+.bg-green-600,
+.bg-emerald-600 {
   background-color: var(--ltr-primary) !important;
 }
 
 .hover\:bg-primary-700:hover,
-.hover\:bg-green-700:hover {
+.hover\:bg-green-700:hover,
+.hover\:bg-emerald-700:hover {
   background-color: var(--ltr-primary-hover) !important;
+}
+
+.bg-accent-500,
+.bg-accent-600 {
+  background-color: var(--ltr-accent) !important;
+}
+
+.hover\:bg-accent-600:hover,
+.hover\:bg-accent-700:hover {
+  background-color: var(--ltr-accent-hover) !important;
 }
 
 .text-primary-600,
