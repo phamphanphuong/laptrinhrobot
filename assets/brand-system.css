@@ -1,0 +1,155 @@
+/* ==========================================================================
+ * Lập Trình Robot (laptrinhrobot.com) — Unified Brand Design System
+ * Single Source of Truth for Typography, Color Tokens, Contrast & Surfaces
+ * Does NOT alter page content, copy, or functional layouts.
+ * ========================================================================== */
+
+:root {
+  /* Brand Emerald (matches homepage index.html & favicon.svg, WCAG AA >= 5.4:1 with white) */
+  --ltr-primary: #047857;
+  --ltr-primary-hover: #065f46;
+  --ltr-primary-deep: #064e3b;
+  --ltr-primary-soft: #ecfdf5;
+  --ltr-primary-border: #a7f3d0;
+
+  /* Action Accent — Burnt Orange (high-contrast CTA buttons, WCAG AA >= 5.1:1 with white) */
+  --ltr-accent: #c2410c;
+  --ltr-accent-hover: #9a3412;
+  --ltr-accent-soft: #fff7ed;
+
+  /* Channel Accent */
+  --ltr-zalo: #0068ff;
+  --ltr-zalo-hover: #0055d4;
+
+  /* Neutrals */
+  --ltr-ink: #0f172a;
+  --ltr-ink-secondary: #334155;
+  --ltr-ink-muted: #475569;
+  --ltr-border: #e2e8e4;
+  --ltr-surface: #ffffff;
+  --ltr-canvas: #f8faf9;
+
+  /* Unified Typography System (33/43 core pages standard) */
+  --ltr-font-heading: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ltr-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ltr-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Motion & Focus */
+  --ltr-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ltr-focus-ring: 0 0 0 3px rgba(4, 120, 87, 0.25);
+}
+
+/* Global Typography Consistency */
+html {
+  font-family: var(--ltr-font-sans);
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--ltr-font-sans);
+}
+
+h1, h2, h3, h4,
+.font-heading,
+.font-display {
+  font-family: var(--ltr-font-heading) !important;
+  text-wrap: balance;
+}
+
+code, pre, kbd, samp,
+.font-mono {
+  font-family: var(--ltr-font-mono) !important;
+}
+
+/* Tabular numerals for prices, countdowns, phone numbers & scores */
+.tabular-nums,
+[class*="price"],
+[class*="timer"],
+time {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Unified Browser Surfaces */
+::selection {
+  background-color: #d1fae5;
+  color: #064e3b;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ltr-primary);
+  outline-offset: 2px;
+}
+
+button,
+a,
+[role="button"] {
+  transition-timing-function: var(--ltr-ease);
+}
+
+/* Subtle Brand-Tinted Scrollbar (WebKit / Chromium) */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7c6bd;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7f968a;
+  background-clip: content-box;
+}
+
+/* WCAG AA Contrast Upgrade for Legacy Green-600/500 Utility Classes */
+.bg-primary-600,
+.bg-green-600 {
+  background-color: var(--ltr-primary) !important;
+}
+
+.hover\:bg-primary-700:hover,
+.hover\:bg-green-700:hover {
+  background-color: var(--ltr-primary-hover) !important;
+}
+
+.text-primary-600,
+.text-primary-700 {
+  color: var(--ltr-primary) !important;
+}
+
+.border-primary-600 {
+  border-color: var(--ltr-primary) !important;
+}
+
+/* Consistent Brand Wordmark Polish */
+header a[href="/"],
+header a[href="index.html"],
+header a[href="#top"] {
+  letter-spacing: -0.015em;
+}
+
+/* Prevent accidental horizontal overflow from code blocks / wide tables */
+img, video, svg {
+  max-width: 100%;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

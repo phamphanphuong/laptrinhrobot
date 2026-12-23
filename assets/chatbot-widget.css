@@ -19,7 +19,8 @@
   --ltr-bot-border: #d8e2dc;
   --ltr-bot-shadow-fab: 0 8px 20px -4px rgba(4, 120, 87, 0.38), 0 3px 8px -2px rgba(15, 23, 42, 0.16);
   --ltr-bot-shadow-panel: 0 18px 40px -12px rgba(15, 23, 42, 0.22), 0 4px 14px -4px rgba(15, 23, 42, 0.08);
-  --ltr-bot-font: 'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ltr-bot-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ltr-bot-heading: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --ltr-bot-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --ltr-bot-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ltr-bot-z: 9990;
@@ -227,10 +228,11 @@
 
 .ltr-bot-title {
   margin: 0;
+  font-family: var(--ltr-bot-heading);
   font-size: 15px;
   font-weight: 700;
   line-height: 1.25;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   color: #ffffff;
 }
 
