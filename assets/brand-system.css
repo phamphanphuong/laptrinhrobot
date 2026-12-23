@@ -228,13 +228,23 @@ img, video, svg {
   line-height: 1;
 }
 
-@media (max-width: 640px) {
-  .ltr-controls {
-    left: 12px;
-    bottom: 76px;
-  }
+@media (max-width: 767px) {
+  .ltr-controls,
   .ltr-controls--with-bot {
-    bottom: 82px;
+    top: 68px;
+    right: 12px;
+    bottom: auto;
+    left: auto;
+    padding: 3px;
+  }
+  .ltr-ctrl-btn {
+    height: 28px;
+    min-width: 28px;
+    padding: 0 7px;
+    font-size: 11px;
+  }
+  .ltr-ctrl-divider {
+    height: 14px;
   }
 }
 
