@@ -1,0 +1,100 @@
+{
+  "site": "laptrinhrobot.com",
+  "brand": "Lập Trình Robot",
+  "updatedAt": "2026-12-23",
+  "contact": {
+    "hotline": "0915.514.419",
+    "tel": "tel:0915514419",
+    "zalo": "https://zalo.me/0915514419",
+    "email": "LapTrinhRobot.com@gmail.com",
+    "address": "Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM",
+    "facebook": "https://facebook.com/laptrinhrobots",
+    "youtube": "https://www.youtube.com/@LapTrinhROBOT_com"
+  },
+  "quickReplies": [
+    {
+      "label": "Lộ trình theo độ tuổi",
+      "question": "Bé từ 7 đến 18 tuổi sẽ học những khóa lập trình và robotics nào tại Lập Trình Robot?"
+    },
+    {
+      "label": "Học phí & hình thức học",
+      "question": "Học phí lớp nhóm và dạy kèm 1:1 tại Lập Trình Robot là bao nhiêu?"
+    },
+    {
+      "label": "Đăng ký học thử miễn phí",
+      "question": "Làm sao để đăng ký học thử và kiểm tra năng lực miễn phí cho con?"
+    }
+  ],
+  "entries": [
+    {
+      "id": "gioi-thieu",
+      "title": "Giới thiệu Trung tâm Lập Trình Robot",
+      "url": "https://laptrinhrobot.com/#top",
+      "keywords": ["xin chào", "chào", "hello", "hi", "giới thiệu", "trung tâm", "là gì", "lập trình robot", "uy tín", "giáo viên", "kỹ sư", "ai dạy"],
+      "answer": "Xin chào! Tôi là **Trợ lý Tư vấn Lập Trình Robot** (`laptrinhrobot.com`) — trung tâm đào tạo Lập trình & Robotics cho học sinh **7–18 tuổi** tại Quận 12, TP.HCM và học Online toàn quốc.\n\n1. **Sứ mệnh:** Xây dựng nền tảng công nghệ vững chắc cho tương lai con cháu.\n2. **Đội ngũ giảng dạy:** Các kỹ sư công nghệ trực tiếp giảng dạy, theo sát từng học sinh (không dùng sinh viên làm thêm đứng lớp).\n3. **Theo dõi tiến độ:** Phụ huynh nhận video sản phẩm thực tế của con qua Zalo sau mỗi buổi học.\n\nBạn muốn tìm hiểu về lộ trình theo độ tuổi, bảng học phí hay đăng ký học thử miễn phí cho bé?"
+    },
+    {
+      "id": "lo-trinh-do-tuoi",
+      "title": "Lộ trình đào tạo chuẩn CSTA (7–18 tuổi)",
+      "url": "https://laptrinhrobot.com/#lo-trinh",
+      "keywords": ["lộ trình", "khóa học", "độ tuổi", "tuổi", "7 tuổi", "8 tuổi", "9 tuổi", "10 tuổi", "11 tuổi", "12 tuổi", "13 tuổi", "14 tuổi", "15 tuổi", "16 tuổi", "17 tuổi", "18 tuổi", "lớp", "cấp 1", "cấp 2", "cấp 3", "học gì", "scratch", "wedo", "lego", "python", "pygame", "pico", "esp32", "micropython", "iot", "ai", "c++", "chuyên tin", "chứng chỉ", "pcep", "pcap", "ap"],
+      "answer": "Lộ trình tại **Lập Trình Robot** được thiết kế chuẩn **CSTA** theo 4 giai đoạn độ tuổi:\n\n1. **7–9 tuổi (Lớp 2–4):** `Scratch 3.0` & `Lego WeDo 2.0` — làm hoạt hình, game tương tác và lắp ráp robot tránh vật cản.\n2. **10–13 tuổi (Lớp 5–8):** `Python`, `Pygame` (24 buổi) & mạch thông minh `Raspberry Pi Pico` / mô hình Smart Home; định hướng thi chứng chỉ quốc tế **PCEP**.\n3. **13–15 tuổi (Lớp 8–10):** `ESP32 MicroPython` & `IoT` (48 buổi), cánh tay robot và app điều khiển từ xa; định hướng thi **PCAP**.\n4. **15–18 tuổi (Cấp 3):** `AI`, `AP Computer Science`, luyện thi **Chuyên Tin C++**, xây dựng Portfolio; định hướng chứng chỉ **AP** và **Microsoft AI**.\n\nNếu bạn cho tôi biết **số tuổi hoặc lớp của bé**, tôi sẽ gợi ý khóa khởi đầu phù hợp nhất."
+    },
+    {
+      "id": "hoc-phi",
+      "title": "Bảng học phí & Hình thức học",
+      "url": "https://laptrinhrobot.com/lien-he.html",
+      "keywords": ["học phí", "giá", "bao nhiêu tiền", "chi phí", "tiền học", "bảng giá", "lớp nhóm", "học chung", "1:1", "1-1", "kèm riêng", "gia sư", "tận nhà", "tại nhà", "online", "hình thức"],
+      "answer": "Hiện trung tâm có 3 hình thức học linh hoạt (minh bạch theo bảng giá trên trang *Liên Hệ & Học Phí*):\n\n1. **Học chung nhóm (3–8 học sinh):** **100.000đ / 1 tiếng** — học trực tiếp tại trung tâm, có hoạt động thi đấu robot mini.\n2. **Dạy kèm 1:1 tại trung tâm** *(Phổ biến)*: **200.000đ / 1,5 tiếng** — cá nhân hóa tốc độ học, kèm hỗ trợ bài tập lập trình ở trường **24/7**.\n3. **Dạy kèm 1:1 tận nhà (TP.HCM):** **500.000đ / 1,5 tiếng** — giáo viên mang sẵn bộ kit thực hành đến tận nhà.\n\nBạn có thể cho bé **kiểm tra năng lực & học thử miễn phí** trước khi chọn hình thức phù hợp."
+    },
+    {
+      "id": "hoc-thu-dang-ky",
+      "title": "Đăng ký học thử & Kiểm tra năng lực miễn phí",
+      "url": "https://laptrinhrobot.com/#dang-ky",
+      "keywords": ["học thử", "đăng ký", "ghi danh", "kiểm tra năng lực", "test", "miễn phí", "tư vấn", "lịch học", "xếp lớp", "bắt đầu"],
+      "answer": "Để đăng ký **học thử & kiểm tra năng lực miễn phí** cho bé, phụ huynh chọn 1 trong 3 cách nhanh nhất:\n\n1. **Điền form trực tiếp:** Vào mục *Đăng Ký Kiểm Tra Năng Lực Miễn Phí* (`#dang-ky`) trên trang chủ — giáo viên gọi lại tư vấn trong vòng **15 phút**.\n2. **Nhắn Zalo:** [0915.514.419](https://zalo.me/0915514419) (gửi độ tuổi/lớp của bé để nhận gợi ý lịch học).\n3. **Gọi Hotline:** `0915.514.419`.\n\nSau buổi kiểm tra, giáo viên sẽ đánh giá tư duy logic và đề xuất lộ trình + lịch học phù hợp nhất cho con."
+    },
+    {
+      "id": "chua-biet-may-tinh-tieng-anh",
+      "title": "Câu hỏi thường gặp: Bé chưa biết máy tính / tiếng Anh",
+      "url": "https://laptrinhrobot.com/#faq",
+      "keywords": ["chưa biết gì", "mới bắt đầu", "tiếng anh", "không giỏi tiếng anh", "máy tính", "theo kịp", "khó không", "có khó", "bắt đầu từ đâu", "con gái"],
+      "answer": "**Hoàn toàn học được!** Trung tâm thiết kế bài giảng trực quan bằng **tiếng Việt** từ con số 0:\n\n- Với học sinh mới (đặc biệt 7–9 tuổi), con bắt đầu bằng kéo-thả khối lệnh **Scratch 3.0** và lắp ráp **Lego WeDo 2.0**, không yêu cầu gõ phím nhanh hay giỏi tiếng Anh.\n- Thuật ngữ lập trình tiếng Anh sẽ được làm quen tự nhiên qua thực hành, giúp bé vừa học công nghệ vừa tăng vốn từ vựng."
+    },
+    {
+      "id": "thiet-bi-kit-robot",
+      "title": "Trang thiết bị, Laptop & Bộ Kit Robotics",
+      "url": "https://laptrinhrobot.com/lien-he.html",
+      "keywords": ["kit", "bộ kit", "mua robot", "mua lego", "laptop", "máy tính cá nhân", "dụng cụ", "thiết bị", "mang gì", "chuẩn bị"],
+      "answer": "Phụ huynh **không cần tự mua bộ kit robot hay Lego** khi bắt đầu học:\n\n- **Tại trung tâm:** Có sẵn đầy đủ bộ thực hành Lego WeDo, Raspberry Pi Pico, ESP32 và trang thiết bị học tập.\n- **Dạy kèm 1:1 tận nhà:** Giáo viên trực tiếp mang theo bộ kit thực hành đến tận nhà mỗi buổi.\n- Khi con đã quen và muốn tự làm thêm dự án tại nhà, giáo viên mới tư vấn chọn bộ kit tiết kiệm, đúng nhu cầu."
+    },
+    {
+      "id": "dia-chi-lien-he",
+      "title": "Địa chỉ, Hotline, Zalo & Email liên hệ",
+      "url": "https://laptrinhrobot.com/lien-he.html",
+      "keywords": ["địa chỉ", "ở đâu", "quận 12", "q12", "nguyễn văn quá", "tphcm", "sài gòn", "bản đồ", "hotline", "số điện thoại", "sđt", "sdt", "zalo", "email", "liên hệ", "facebook", "youtube", "giờ làm việc"],
+      "answer": "Thông tin liên hệ chính thức của **Lập Trình Robot**:\n\n- **Địa chỉ:** Số 12/5, Hẻm 556 Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM.\n- **Hotline / Zalo:** `0915.514.419`.\n- **Email:** `LapTrinhRobot.com@gmail.com`.\n- **Facebook:** `facebook.com/laptrinhrobots` · **YouTube:** `@LapTrinhROBOT_com`.\n\n*Mẹo nhanh:* Phụ huynh có thể nhấn nút **Nhắn Zalo** hoặc **Gọi Hotline** màu xanh ở góc phải bên dưới để trao đổi trực tiếp với giáo viên."
+    },
+    {
+      "id": "chuyen-tin-va-chuyen-de",
+      "title": "Luyện thi Chuyên Tin C++ & Chuyên đề mở rộng",
+      "url": "https://laptrinhrobot.com/tin10.html",
+      "keywords": ["chuyên tin", "lớp 10", "tin 10", "thi chuyên", "c++", "competitive", "đề thi", "competition", "igcse", "vật lý", "physics", "xây dựng", "python xây dựng"],
+      "answer": "Ngoài lộ trình robotics cho lứa tuổi 7–18, website còn có các chuyên đề & tài liệu chuyên sâu:\n\n1. **Luyện thi Chuyên Tin C++ (Lớp 10):** Lộ trình thuật toán & giải đề thực chiến (`/tin10.html`).\n2. **Thư viện đề thi Chuyên Tin:** Kho đề luyện tập chọn lọc (`/competition.html`).\n3. **Vật lý thực nghiệm IGCSE:** Học vật lý gắn với mô phỏng & thực nghiệm (`/physics.html`).\n4. **Python ứng dụng Xây dựng:** Ứng dụng lập trình vào kỹ thuật chuyên ngành (`/python-xay-dung/index.html`)."
+    },
+    {
+      "id": "tien-ich-web",
+      "title": "Tiện ích học tập miễn phí trên website",
+      "url": "https://laptrinhrobot.com/pomodoro.html",
+      "keywords": ["pomodoro", "lịch âm", "tết", "tiện ích", "công cụ", "tập trung", "đồng hồ"],
+      "answer": "Trên thanh menu của `laptrinhrobot.com` có sẵn các tiện ích miễn phí cho học sinh & phụ huynh:\n\n- **Pomodoro (`/pomodoro.html`):** Đồng hồ quản lý thời gian tập trung khi học và làm bài tập.\n- **Lịch Âm & Tết (`/amlich.html`):** Tra cứu lịch âm, ngày lễ tiện lợi."
+    },
+    {
+      "id": "tien-do-phu-huynh",
+      "title": "Cách phụ huynh theo dõi tiến độ học tập",
+      "url": "https://laptrinhrobot.com/#top",
+      "keywords": ["theo dõi", "tiến độ", "báo cáo", "video", "kết quả", "sản phẩm", "đánh giá", "phụ huynh", "nhận xét", "zalo báo cáo"],
+      "answer": "Mỗi học sinh đều được theo dõi sát theo sản phẩm thực tế:\n\n- **Video sau mỗi buổi học:** Giáo viên quay lại mô hình robot, game hoặc ứng dụng con tự làm và gửi trực tiếp cho phụ huynh qua **Zalo**.\n- **Hỗ trợ 24/7 (lớp 1:1):** Con được giải đáp khi gặp khó khăn với bài tập lập trình ở trường.\n- **Định hướng dài hạn:** Lộ trình nối tiếp lên chứng chỉ quốc tế (`PCEP`, `PCAP`, `AP CS`, `Microsoft AI`) và Portfolio cá nhân."
+    }
+  ]
+}
